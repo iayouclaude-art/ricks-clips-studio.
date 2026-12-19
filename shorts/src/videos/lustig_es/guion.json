@@ -1,0 +1,393 @@
+{
+ "titulo": "El hombre que vendió la Torre Eiffel",
+ "fuentes": [
+  "Wikipedia, 'Victor Lustig' (en.wikipedia.org/wiki/Victor_Lustig): posed as a government official, Hôtel de Crillon meeting, André Poisson, bribe, fled to Austria, second attempt reported to police, died 11 March 1947 at the Medical Center for Federal Prisoners, Springfield, Missouri.",
+  "Smithsonian Magazine, 'The Smoothest Con Man That Ever Lived' (smithsonianmag.com/history/the-smoothest-con-man-that-ever-lived-29861908/).",
+  "Mental Floss, 'Smooth Operator: How Victor Lustig Sold the Eiffel Tower' (mentalfloss.com/article/12809/smooth-operator-how-victor-lustig-sold-eiffel-tower): second sale attempt, the mark went to the police.",
+  "The Mob Museum, 'The long con of underworld grifter Count Victor Lustig' (themobmuseum.org/blog/the-long-con-of-underworld-grifter-count-victor-lustig/): death certificate listed his occupation as 'apprentice salesman'.",
+  "Sources disagree on the number of dealers (five or six) and the bribe amount: the script does not state them."
+ ],
+ "personajes": [
+  {
+   "id": "lustig",
+   "nombre": "Victor Lustig",
+   "papel": "hombre",
+   "rasgos": {
+    "sombrero": "chistera",
+    "colorSombrero": "#1c1b24",
+    "chaqueta": "#2b2f4a",
+    "pantalon": "#22242f",
+    "zapatos": "#141318",
+    "cara": "bigote",
+    "colorPelo": "#1f1a17",
+    "botones": "#e0b84a"
+   }
+  },
+  {
+   "id": "poisson",
+   "nombre": "André Poisson",
+   "papel": "hombre",
+   "rasgos": {
+    "robusto": true,
+    "sombrero": "gorra",
+    "colorSombrero": "#5a4632",
+    "chaqueta": "#9a6236",
+    "pantalon": "#5a4632",
+    "cara": "bigote",
+    "colorPelo": "#4a3426",
+    "piel": "#f6cfa6"
+   }
+  },
+  {
+   "id": "madame",
+   "nombre": "Madame Poisson",
+   "papel": "mujer",
+   "rasgos": {
+    "chaqueta": "#8a3a8a",
+    "vestido": true,
+    "pelo": "mono",
+    "colorPelo": "#5a3a26"
+   }
+  },
+  {
+   "id": "dealer",
+   "nombre": "Chatarrero",
+   "papel": "hombre",
+   "rasgos": {
+    "sombrero": "gorra",
+    "colorSombrero": "#3a3d47",
+    "chaqueta": "#55708a",
+    "pantalon": "#3a3d47",
+    "cara": "barba",
+    "colorPelo": "#8a5a2b"
+   }
+  },
+  {
+   "id": "waiter",
+   "nombre": "Camarero",
+   "papel": "hombre",
+   "rasgos": {
+    "chaqueta": "#f4f1ea",
+    "pantalon": "#1f1a17",
+    "cara": "bigote",
+    "botones": "#1f1a17",
+    "colorPelo": "#2a2420"
+   }
+  },
+  {
+   "id": "buyer",
+   "nombre": "Siguiente comprador",
+   "papel": "hombre",
+   "rasgos": {
+    "sombrero": "boina",
+    "colorSombrero": "#2a2530",
+    "chaqueta": "#a8322c",
+    "pantalon": "#3a3d47",
+    "cara": "gafas",
+    "robusto": true
+   }
+  },
+  {
+   "id": "cop",
+   "nombre": "Policía",
+   "papel": "policia"
+  }
+ ],
+ "frases": [
+  {
+   "texto": "En 1925, un hombre vendió la Torre Eiffel… y luego volvió para venderla otra vez.",
+   "beat": "gancho",
+   "lugar": "paris",
+   "hora": "dia",
+   "clima": "despejado",
+   "plano": "general",
+   "cifra": {
+    "texto": "1925"
+   },
+   "actuan": [
+    {
+     "id": "lustig",
+     "accion": "quieto",
+     "expr": "grin"
+    }
+   ]
+  },
+  {
+   "texto": "París. La torre se oxida, la pintura se cae, y los periódicos dicen que arreglarla costará una fortuna.",
+   "beat": "lugar",
+   "lugar": "paris",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "waiter",
+     "accion": "senalar",
+     "expr": "shock",
+     "globo": "exclamacion"
+    },
+    {
+     "id": "dealer",
+     "accion": "quieto",
+     "expr": "nervous"
+    }
+   ],
+   "corte": true
+  },
+  {
+   "texto": "El estafador Victor Lustig lo lee… y sonríe.",
+   "beat": "escalada",
+   "lugar": "paris",
+   "hora": "dia",
+   "clima": "despejado",
+   "plano": "primer_plano",
+   "actuan": [
+    {
+     "id": "lustig",
+     "accion": "sentado",
+     "expr": "grin",
+     "globo": "idea"
+    }
+   ],
+   "corte": true
+  },
+  {
+   "texto": "Falsifica cartas del gobierno e invita a varios chatarreros a un hotel de lujo.",
+   "beat": "escalada",
+   "lugar": "salon",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "lustig",
+     "accion": "quieto",
+     "expr": "proud"
+    },
+    {
+     "id": "poisson",
+     "accion": "caminar",
+     "expr": "smile"
+    },
+    {
+     "id": "dealer",
+     "accion": "caminar",
+     "expr": "smile"
+    }
+   ]
+  },
+  {
+   "texto": "«La ciudad ya no puede mantener la torre», susurra. «Se venderá como chatarra. Siete mil toneladas de hierro.»",
+   "beat": "escalada",
+   "lugar": "salon",
+   "hora": "dia",
+   "clima": "despejado",
+   "golpe": false,
+   "cifra": {
+    "texto": "7.000",
+    "sub": "toneladas de hierro",
+    "palabra": "Siete"
+   },
+   "actuan": [
+    {
+     "id": "lustig",
+     "accion": "hablar",
+     "expr": "evil",
+     "habla": true
+    },
+    {
+     "id": "poisson",
+     "accion": "asustarse",
+     "expr": "shock"
+    },
+    {
+     "id": "dealer",
+     "accion": "quieto",
+     "expr": "shock",
+     "globo": "exclamacion"
+    }
+   ]
+  },
+  {
+   "texto": "Un chatarrero, André Poisson, la quiere a toda costa.",
+   "beat": "escalada",
+   "lugar": "salon",
+   "hora": "dia",
+   "clima": "despejado",
+   "plano": "medio",
+   "actuan": [
+    {
+     "id": "poisson",
+     "accion": "celebrar",
+     "expr": "love",
+     "globo": "corazon"
+    }
+   ]
+  },
+  {
+   "texto": "Pero su esposa nota algo raro.",
+   "beat": "escalada",
+   "lugar": "salon",
+   "hora": "atardecer",
+   "clima": "despejado",
+   "plano": "medio",
+   "actuan": [
+    {
+     "id": "madame",
+     "accion": "quieto",
+     "expr": "stern",
+     "globo": "interrogacion"
+    },
+    {
+     "id": "poisson",
+     "accion": "quieto",
+     "expr": "nervous"
+    }
+   ]
+  },
+  {
+   "texto": "Espera… ¿qué? De pronto Lustig confiesa que es un funcionario mal pagado, y que necesita un soborno.",
+   "beat": "misterio",
+   "lugar": "salon",
+   "hora": "atardecer",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "lustig",
+     "accion": "encogerse",
+     "expr": "shy",
+     "globo": "sudor"
+    },
+    {
+     "id": "poisson",
+     "accion": "quieto",
+     "expr": "confused",
+     "globo": "interrogacion"
+    }
+   ]
+  },
+  {
+   "texto": "Fíjate: para Poisson, solo un funcionario de verdad se atrevería a pedir un soborno.",
+   "beat": "giro",
+   "lugar": "paris",
+   "hora": "noche",
+   "clima": "despejado",
+   "plano": "medio",
+   "actuan": [
+    {
+     "id": "poisson",
+     "accion": "pensar",
+     "expr": "think",
+     "globo": "idea"
+    }
+   ]
+  },
+  {
+   "texto": "Es como un camarero que te pide propina. Parece lo más normal.",
+   "beat": "giro",
+   "lugar": "paris",
+   "hora": "noche",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "waiter",
+     "accion": "senalar",
+     "expr": "smile"
+    },
+    {
+     "id": "dealer",
+     "accion": "quieto",
+     "expr": "smile_closed"
+    }
+   ]
+  },
+  {
+   "texto": "Así que Poisson paga la torre, más el soborno,",
+   "beat": "escalada",
+   "lugar": "salon",
+   "hora": "noche",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "poisson",
+     "accion": "quieto",
+     "expr": "proud"
+    },
+    {
+     "id": "lustig",
+     "accion": "celebrar",
+     "expr": "laugh"
+    }
+   ]
+  },
+  {
+   "texto": "y Lustig se sube a un tren a Viena con el dinero.",
+   "beat": "escalada",
+   "lugar": "estacion",
+   "hora": "noche",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "lustig",
+     "accion": "correr",
+     "expr": "laugh"
+    }
+   ]
+  },
+  {
+   "texto": "Por suerte para Lustig, a Poisson le dio demasiada vergüenza ir a la policía.",
+   "beat": "suerte",
+   "lugar": "paris",
+   "hora": "noche",
+   "clima": "despejado",
+   "plano": "medio",
+   "actuan": [
+    {
+     "id": "poisson",
+     "accion": "sentado",
+     "expr": "shy",
+     "globo": "sudor"
+    }
+   ]
+  },
+  {
+   "texto": "Por desgracia, al siguiente comprador no.",
+   "beat": "desgracia",
+   "lugar": "paris",
+   "hora": "noche",
+   "clima": "despejado",
+   "golpe": true,
+   "actuan": [
+    {
+     "id": "buyer",
+     "accion": "senalar",
+     "expr": "angry",
+     "globo": "enfado"
+    },
+    {
+     "id": "cop",
+     "accion": "correr",
+     "expr": "determined"
+    }
+   ],
+   "corte": true
+  },
+  {
+   "texto": "Años después, Lustig murió en el hospital de una prisión. Su certificado de defunción decía que su oficio era… aprendiz de vendedor.",
+   "beat": "remate",
+   "lugar": "carcel",
+   "hora": "noche",
+   "clima": "despejado",
+   "cifra": {
+    "texto": "APRENDIZ DE VENDEDOR",
+    "sub": "oficio",
+    "palabra": "aprendiz"
+   },
+   "actuan": [
+    {
+     "id": "lustig",
+     "accion": "sentado",
+     "expr": "tired"
+    }
+   ]
+  }
+ ]
+}

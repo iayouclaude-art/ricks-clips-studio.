@@ -1,0 +1,295 @@
+{
+ "t1": {
+  "camara": [
+   {
+    "u": 0,
+    "pos": [
+     0.55,
+     0.62,
+     4.0
+    ],
+    "look": [
+     0.1,
+     3.4,
+     -7.4
+    ],
+    "fov": 46
+   },
+   {
+    "u": 1,
+    "pos": [
+     0.35,
+     0.7,
+     3.1
+    ],
+    "look": [
+     0.05,
+     3.2,
+     -7.4
+    ],
+    "fov": 44
+   }
+  ],
+  "dof": {
+   "cInf": 4,
+   "foco": [
+    0,
+    1.4,
+    0.7
+   ]
+  },
+  "actores": {
+   "lustig": {
+    "z": 0.7
+   }
+  },
+  "variante": 3,
+  "zoom": "out"
+ },
+ "t12": {
+  "camara": [
+   {
+    "u": 0,
+    "pos": [
+     -6.2,
+     1.5,
+     4.4
+    ],
+    "look": [
+     -3.6,
+     2.1,
+     -3
+    ],
+    "fov": 50
+   },
+   {
+    "u": 1,
+    "pos": [
+     1.6,
+     1.6,
+     4.6
+    ],
+    "look": [
+     5.5,
+     2.4,
+     -5
+    ],
+    "fov": 48
+   }
+  ],
+  "dof": {
+   "cInf": 6,
+   "foco": [
+    0,
+    1.3,
+    0
+   ]
+  },
+  "actores": {
+   "lustig": {
+    "x": -4,
+    "hastaX": 3
+   }
+  }
+ },
+ "t13": {
+  "camara": [
+   {
+    "u": 0,
+    "pos": [
+     0.35,
+     1.05,
+     3.3
+    ],
+    "look": [
+     -0.6,
+     1.5,
+     -6
+    ],
+    "fov": 40
+   },
+   {
+    "u": 1,
+    "pos": [
+     0.25,
+     1.0,
+     2.6
+    ],
+    "look": [
+     -0.55,
+     1.5,
+     -6
+    ],
+    "fov": 38
+   }
+  ],
+  "dof": {
+   "cInf": 10,
+   "foco": [
+    0,
+    1.1,
+    0
+   ]
+  },
+  "zooms": [
+   {
+    "f": 1414,
+    "k": 0.18
+   }
+  ],
+  "zoom": "out"
+ },
+ "t15": {
+  "camara": [
+   {
+    "u": 0,
+    "pos": [
+     0.4,
+     1.35,
+     4.2
+    ],
+    "look": [
+     0.6,
+     1.5,
+     -5
+    ],
+    "fov": 46
+   },
+   {
+    "u": 1,
+    "pos": [
+     0.25,
+     1.3,
+     3.2
+    ],
+    "look": [
+     0.0,
+     1.4,
+     -5
+    ],
+    "fov": 42
+   }
+  ],
+  "dof": {
+   "cInf": 10,
+   "foco": [
+    0,
+    1.1,
+    0
+   ]
+  },
+  "zooms": [
+   {
+    "f": 1696,
+    "k": 0.18
+   }
+  ],
+  "zoom": "out"
+ },
+ "t9": {
+  "actores": {
+   "waiter": {
+    "z": 0.45
+   }
+  },
+  "variante": 3,
+  "zoom": "out"
+ },
+ "t10": {
+  "actores": {
+   "waiter": {
+    "z": 0.45
+   }
+  },
+  "variante": 3,
+  "zooms": [
+   {
+    "f": 1139,
+    "k": 0.15
+   }
+  ],
+  "paso": 42
+ },
+ "t2": {
+  "variante": 3,
+  "zoom": "in"
+ },
+ "t14": {
+  "variante": 3
+ },
+ "t5": {
+  "zooms": [
+   {
+    "f": 630,
+    "k": 0.22,
+    "hasta": 645
+   }
+  ]
+ },
+ "t8": {
+  "zooms": [
+   {
+    "f": 946,
+    "k": 0.15
+   }
+  ],
+  "paso": 50
+ },
+ "t11": {
+  "zooms": [
+   {
+    "f": 1246,
+    "k": 0.15
+   }
+  ],
+  "zoom": "in"
+ },
+ "t3": {
+  "zoom": "out"
+ },
+ "t4": {
+  "zoom": "out"
+ },
+ "t7": {
+  "zoom": "in"
+ },
+ "_personajes": {
+  "lustig": {
+   "collar": "#f6f3ea",
+   "lapels": true,
+   "bow": "#c22a33",
+   "pocket": "#e0444c",
+   "skin": "#fbf3ea"
+  },
+  "poisson": {
+   "collar": "#f6f3ea",
+   "lapels": true,
+   "tie": "#2f5a8a",
+   "skin": "#f7ece0"
+  },
+  "dealer": {
+   "collar": "#ece6d6",
+   "lapels": true,
+   "tie": "#7a2a2a",
+   "skin": "#f9f1e8"
+  },
+  "waiter": {
+   "collar": "#ffffff",
+   "bow": "#1a1a1e",
+   "apron": "#fbfbf7",
+   "skin": "#fbf3ea"
+  },
+  "madame": {
+   "necklace": "#fbf6ea",
+   "skin": "#fdf5ee"
+  },
+  "buyer": {
+   "scarf": "#e8b83a",
+   "skin": "#f8efe6"
+  },
+  "cop": {
+   "badge": "#f2c94c",
+   "skin": "#f9f1e8"
+  }
+ }
+}

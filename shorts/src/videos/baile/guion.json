@@ -1,0 +1,513 @@
+{
+ "titulo": "The Dancing Plague of 1518",
+ "fuentes": [
+  "Wikipedia, 'Dancing plague of 1518' (en.wikipedia.org/wiki/Dancing_plague_of_1518): began July 1518 in Strasbourg with Frau Troffea; she danced for four to six days; estimates of 50 to 400 dancers; physicians blamed 'hot blood'; the council opened two guildhalls and the grain market, built a wooden stage, hired musicians and professional dancers; later took the dancers to a shrine of Saint Vitus; ended in early September.",
+  "History.com, 'What Was the Dancing Plague of 1518?' (history.com/articles/what-was-the-dancing-plague-of-1518): as many as 400 dancers by August; authorities prescribed more dancing, built a stage and hired musicians.",
+  "John Waller, 'A Time to Dance, a Time to Die' (2008) and 'A forgotten plague: making sense of dancing mania', The Lancet (2009): famine and disease in 1517-18, fear of Saint Vitus' curse, mass psychogenic illness; the council then banned public dancing and music and sent the dancers to the shrine of Saint Vitus near Saverne.",
+  "Deaths are disputed: the surviving council records do not mention any, so the script only says some collapsed."
+ ],
+ "personajes": [
+  {
+   "id": "troffea",
+   "nombre": "Frau Troffea",
+   "papel": "mujer",
+   "rasgos": {
+    "chaqueta": "#b8452e",
+    "vestido": true,
+    "sombrero": "cofia",
+    "colorSombrero": "#f1ece0",
+    "pelo": "mono",
+    "colorPelo": "#6a3f24",
+    "zapatos": "#4a3020"
+   }
+  },
+  {
+   "id": "vecina",
+   "nombre": "Neighbor",
+   "papel": "mujer",
+   "rasgos": {
+    "chaqueta": "#4f6f8f",
+    "vestido": true,
+    "sombrero": "cofia",
+    "colorSombrero": "#ece6d6",
+    "pelo": "largo",
+    "colorPelo": "#a8742e"
+   }
+  },
+  {
+   "id": "herrero",
+   "nombre": "Townsman",
+   "papel": "hombre",
+   "rasgos": {
+    "chaqueta": "#7a5a3a",
+    "pantalon": "#4a3a2a",
+    "cara": "barba",
+    "colorPelo": "#3a2a1f",
+    "robusto": true
+   }
+  },
+  {
+   "id": "joven",
+   "nombre": "Young man",
+   "papel": "hombre",
+   "rasgos": {
+    "chaqueta": "#5f7f3a",
+    "pantalon": "#5a4632",
+    "sombrero": "boina",
+    "colorSombrero": "#8a2e2e"
+   }
+  },
+  {
+   "id": "medico",
+   "nombre": "Doctor",
+   "papel": "hombre",
+   "rasgos": {
+    "chaqueta": "#24202c",
+    "pantalon": "#24202c",
+    "vestido": true,
+    "sombrero": "birrete",
+    "colorSombrero": "#1a1720",
+    "cara": "gafas",
+    "colorPelo": "#d9d6d2"
+   }
+  },
+  {
+   "id": "concejal",
+   "nombre": "Councilman",
+   "papel": "hombre",
+   "rasgos": {
+    "chaqueta": "#6a1f2a",
+    "pantalon": "#2a2026",
+    "robusto": true,
+    "sombrero": "boina",
+    "colorSombrero": "#1f1a1c",
+    "cara": "bigote",
+    "botones": "#e0b84a",
+    "extra": "capa",
+    "colorExtra": "#3a1a20"
+   }
+  },
+  {
+   "id": "musico",
+   "nombre": "Piper",
+   "papel": "hombre",
+   "rasgos": {
+    "chaqueta": "#d9a441",
+    "pantalon": "#8a2e2e",
+    "sombrero": "boina",
+    "colorSombrero": "#2a5a8a",
+    "colorPelo": "#b5442a"
+   }
+  },
+  {
+   "id": "bailarin",
+   "nombre": "Hired dancer",
+   "papel": "hombre",
+   "rasgos": {
+    "chaqueta": "#2e6a8a",
+    "pantalon": "#e8dcc0",
+    "sombrero": "fiesta",
+    "colorSombrero": "#d9a441"
+   }
+  },
+  {
+   "id": "cura",
+   "nombre": "Priest",
+   "papel": "hombre",
+   "rasgos": {
+    "chaqueta": "#efe9dc",
+    "pantalon": "#efe9dc",
+    "vestido": true,
+    "cara": "nada",
+    "colorPelo": "#5a4030",
+    "edad": "mayor"
+   }
+  },
+  {
+   "id": "gente1",
+   "nombre": "Dancer",
+   "papel": "mujer",
+   "rasgos": {
+    "chaqueta": "#8a6a9a",
+    "vestido": true,
+    "sombrero": "cofia",
+    "colorSombrero": "#efe8d8",
+    "pelo": "largo",
+    "colorPelo": "#3a2a1f"
+   }
+  },
+  {
+   "id": "gente2",
+   "nombre": "Dancer",
+   "papel": "hombre",
+   "rasgos": {
+    "chaqueta": "#9a7a3a",
+    "pantalon": "#3a3a4a",
+    "sombrero": "gorro",
+    "colorSombrero": "#5a7a3a",
+    "cara": "bigote",
+    "colorPelo": "#6a4a2a"
+   }
+  },
+  {
+   "id": "gente3",
+   "nombre": "Dancer",
+   "papel": "mujer",
+   "rasgos": {
+    "chaqueta": "#3a7a6a",
+    "vestido": true,
+    "pelo": "mono",
+    "colorPelo": "#b5442a"
+   }
+  },
+  {
+   "id": "gente4",
+   "nombre": "Dancer",
+   "papel": "hombre",
+   "rasgos": {
+    "chaqueta": "#a83a3a",
+    "pantalon": "#4a3a2a",
+    "sombrero": "boina",
+    "colorSombrero": "#3a4a6a",
+    "colorPelo": "#2a2020"
+   }
+  },
+  {
+   "id": "gente5",
+   "nombre": "Dancer",
+   "papel": "mujer",
+   "rasgos": {
+    "chaqueta": "#c8a050",
+    "vestido": true,
+    "sombrero": "cofia",
+    "colorSombrero": "#f4efe2",
+    "colorPelo": "#6a3f24",
+    "edad": "mayor"
+   }
+  },
+  {
+   "id": "gente6",
+   "nombre": "Dancer",
+   "papel": "hombre",
+   "rasgos": {
+    "chaqueta": "#4a5a7a",
+    "pantalon": "#6a5a3a",
+    "cara": "barba",
+    "colorPelo": "#8a6a3a",
+    "robusto": true
+   }
+  }
+ ],
+ "frases": [
+  {
+   "texto": "In 1518, a woman started dancing in the street… and couldn't stop.",
+   "beat": "gancho",
+   "lugar": "medieval",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "troffea",
+     "accion": "bailar",
+     "expr": "laugh"
+    },
+    {
+     "id": "herrero",
+     "accion": "quieto",
+     "expr": "shock",
+     "globo": "exclamacion"
+    }
+   ],
+   "plano": "general",
+   "cifra": {
+    "texto": "1518"
+   }
+  },
+  {
+   "texto": "Strasbourg, July. Frau Troffea dances for nearly a week, barely stopping to rest.",
+   "beat": "lugar",
+   "lugar": "medieval",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "troffea",
+     "accion": "bailar",
+     "expr": "tired"
+    }
+   ],
+   "plano": "medio",
+   "corte": true
+  },
+  {
+   "texto": "Then others join her. First a few dozen. Within a month, as many as four hundred people are dancing in the streets.",
+   "beat": "escalada",
+   "lugar": "medieval",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "troffea",
+     "accion": "bailar",
+     "expr": "dazed"
+    },
+    {
+     "id": "vecina",
+     "accion": "bailar",
+     "expr": "shock"
+    },
+    {
+     "id": "herrero",
+     "accion": "bailar",
+     "expr": "scared"
+    },
+    {
+     "id": "joven",
+     "accion": "bailar",
+     "expr": "confused"
+    },
+    {
+     "id": "gente1",
+     "accion": "bailar",
+     "expr": "tired"
+    },
+    {
+     "id": "gente2",
+     "accion": "bailar",
+     "expr": "dazed"
+    },
+    {
+     "id": "gente3",
+     "accion": "bailar",
+     "expr": "scared"
+    },
+    {
+     "id": "gente4",
+     "accion": "bailar",
+     "expr": "laugh"
+    },
+    {
+     "id": "gente5",
+     "accion": "bailar",
+     "expr": "pained"
+    },
+    {
+     "id": "gente6",
+     "accion": "bailar",
+     "expr": "confused"
+    }
+   ],
+   "plano": "general",
+   "cifra": {
+    "texto": "400",
+    "sub": "dancers",
+    "palabra": "four"
+   },
+   "corte": true
+  },
+  {
+   "texto": "The city asks its doctors what's wrong. Their diagnosis? Hot blood.",
+   "beat": "escalada",
+   "lugar": "sala",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "medico",
+     "accion": "pensar",
+     "expr": "think",
+     "globo": "puntos"
+    },
+    {
+     "id": "concejal",
+     "accion": "quieto",
+     "expr": "nervous"
+    }
+   ],
+   "plano": "medio"
+  },
+  {
+   "texto": "And the cure for hot blood… is more dancing.",
+   "beat": "escalada",
+   "lugar": "sala",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "medico",
+     "accion": "senalar",
+     "expr": "proud",
+     "globo": "idea"
+    },
+    {
+     "id": "concejal",
+     "accion": "quieto",
+     "expr": "shock",
+     "globo": "exclamacion"
+    }
+   ],
+   "plano": "primer_plano",
+   "corte": true
+  },
+  {
+   "texto": "So the council clears out two guildhalls, builds a wooden stage, and hires a band.",
+   "beat": "escalada",
+   "lugar": "medieval",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "concejal",
+     "accion": "senalar",
+     "expr": "proud"
+    },
+    {
+     "id": "musico",
+     "accion": "bailar",
+     "expr": "smile",
+     "globo": "musica"
+    }
+   ],
+   "plano": "medio",
+   "corte": true
+  },
+  {
+   "texto": "They even pay professional dancers to keep everyone moving.",
+   "beat": "escalada",
+   "lugar": "medieval",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "bailarin",
+     "accion": "bailar",
+     "expr": "grin"
+    },
+    {
+     "id": "vecina",
+     "accion": "bailar",
+     "expr": "tired"
+    }
+   ],
+   "plano": "medio",
+   "corte": true
+  },
+  {
+   "texto": "Luckily, the music keeps the dancers going.",
+   "beat": "suerte",
+   "lugar": "medieval",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "musico",
+     "accion": "bailar",
+     "expr": "laugh",
+     "globo": "musica"
+    },
+    {
+     "id": "joven",
+     "accion": "bailar",
+     "expr": "smile"
+    }
+   ],
+   "plano": "medio",
+   "corte": true
+  },
+  {
+   "texto": "Unluckily… that's exactly the problem. The music pulls in even more dancers, and some collapse from exhaustion.",
+   "beat": "desgracia",
+   "lugar": "medieval",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "herrero",
+     "accion": "caer",
+     "expr": "dazed"
+    },
+    {
+     "id": "troffea",
+     "accion": "bailar",
+     "expr": "pained"
+    }
+   ],
+   "golpe": "problem",
+   "plano": "general",
+   "corte": true
+  },
+  {
+   "texto": "Here's the thing: it probably wasn't a disease at all. People were starving, sick, and terrified of a saint's curse. And fear spreads like a yawn in a quiet room.",
+   "beat": "giro",
+   "lugar": "medieval",
+   "hora": "atardecer",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "troffea",
+     "accion": "quieto",
+     "expr": "scared"
+    }
+   ],
+   "plano": "primer_plano",
+   "corte": true
+  },
+  {
+   "texto": "Finally, the city bans music and sends the dancers up a mountain to the shrine of Saint Vitus.",
+   "beat": "escalada",
+   "lugar": "ermita",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "troffea",
+     "accion": "caminar",
+     "expr": "tired"
+    },
+    {
+     "id": "cura",
+     "accion": "saludar",
+     "expr": "smile"
+    }
+   ],
+   "plano": "general"
+  },
+  {
+   "texto": "By September, the dancing stops.",
+   "beat": "remate",
+   "lugar": "ermita",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "troffea",
+     "accion": "quieto",
+     "expr": "relief"
+    }
+   ],
+   "plano": "medio",
+   "corte": true
+  },
+  {
+   "texto": "The city that hired a band to cure a plague… cured it by banning music.",
+   "beat": "remate",
+   "lugar": "medieval",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "musico",
+     "accion": "llorar",
+     "expr": "cry"
+    },
+    {
+     "id": "concejal",
+     "accion": "quieto",
+     "expr": "stern"
+    }
+   ],
+   "plano": "medio",
+   "corte": true
+  }
+ ]
+}

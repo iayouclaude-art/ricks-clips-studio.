@@ -1,0 +1,1058 @@
+{
+ "t1": {
+  "variante": 3,
+  "actores": {
+   "lindberg": {
+    "x": -0.45,
+    "z": -1.75,
+    "mira": 1
+   },
+   "alpers": {
+    "x": 0.6,
+    "z": -1.75,
+    "mira": -1
+   }
+  },
+  "camara": [
+   {
+    "u": 0,
+    "pos": [
+     0.1,
+     1.6,
+     3.4
+    ],
+    "look": [
+     0,
+     1.2,
+     -1.3
+    ],
+    "fov": 44
+   },
+   {
+    "u": 0.3,
+    "pos": [
+     0.05,
+     1.52,
+     1.7
+    ],
+    "look": [
+     0,
+     1.18,
+     -1.3
+    ],
+    "fov": 43,
+    "curva": "salida"
+   },
+   {
+    "u": 1,
+    "pos": [
+     0,
+     1.5,
+     1.35
+    ],
+    "look": [
+     -0.05,
+     1.18,
+     -1.3
+    ],
+    "fov": 42
+   }
+  ],
+  "dof": {
+   "cInf": 9,
+   "foco": [
+    -0.45,
+    1.45,
+    -1.75
+   ]
+  },
+  "zooms": [
+   {
+    "f": 35,
+    "k": 0.16,
+    "foco": "cara:lindberg"
+   }
+  ],
+  "quitarEfectos": true
+ },
+ "t2": {
+  "variante": 1,
+  "actores": {
+   "tendero": {
+    "x": 2.2,
+    "z": -0.9,
+    "mira": 0
+   }
+  },
+  "camara": [
+   {
+    "u": 0,
+    "pos": [
+     2.5,
+     1.55,
+     3.2
+    ],
+    "look": [
+     2.3,
+     1.9,
+     -2.0
+    ],
+    "fov": 46
+   },
+   {
+    "u": 1,
+    "pos": [
+     3.0,
+     1.7,
+     5.6
+    ],
+    "look": [
+     3.0,
+     2.6,
+     -3.4
+    ],
+    "fov": 50
+   }
+  ],
+  "dof": {
+   "cInf": 5,
+   "foco": [
+    2.2,
+    1.4,
+    -0.9
+   ]
+  },
+  "zooms": [
+   {
+    "f": 115,
+    "k": 0.11,
+    "foco": [
+     3.0,
+     4.1,
+     -3.28
+    ]
+   }
+  ],
+  "quitarEfectos": true
+ },
+ "t3": {
+  "variante": 3,
+  "actores": {
+   "lindberg": {
+    "x": -0.45,
+    "z": -1.75,
+    "mira": 1
+   },
+   "alpers": {
+    "x": 0.6,
+    "z": -1.75,
+    "mira": -1
+   }
+  },
+  "camara": [
+   {
+    "u": 0,
+    "pos": [
+     -0.9,
+     1.55,
+     2.4
+    ],
+    "look": [
+     -0.1,
+     1.2,
+     -1.3
+    ],
+    "fov": 44
+   },
+   {
+    "u": 1,
+    "pos": [
+     0.6,
+     1.5,
+     2.0
+    ],
+    "look": [
+     0.1,
+     1.2,
+     -1.3
+    ],
+    "fov": 44
+   }
+  ],
+  "dof": {
+   "cInf": 9,
+   "foco": [
+    -0.45,
+    1.45,
+    -1.75
+   ]
+  },
+  "zooms": [
+   {
+    "f": 171,
+    "k": 0.14,
+    "hasta": 262
+   },
+   {
+    "f": 265,
+    "k": 0.12,
+    "foco": "cara:lindberg"
+   }
+  ],
+  "hora": "noche",
+  "insertos": [
+   {
+    "a": 252,
+    "b": 292,
+    "tipo": "mapa",
+    "titulo": "New York State",
+    "pasos": [
+     {
+      "f": 253,
+      "texto": "Our map"
+     },
+     {
+      "f": 265,
+      "sello": "COPIED!"
+     }
+    ]
+   }
+  ]
+ },
+ "t4": {
+  "variante": 3,
+  "actores": {
+   "lindberg": {
+    "x": -0.45,
+    "z": -1.75,
+    "mira": 1
+   },
+   "alpers": {
+    "x": 0.6,
+    "z": -1.75,
+    "mira": -1
+   }
+  },
+  "camara": [
+   {
+    "u": 0,
+    "pos": [
+     0.6,
+     1.5,
+     2.0
+    ],
+    "look": [
+     0.1,
+     1.2,
+     -1.3
+    ],
+    "fov": 44
+   },
+   {
+    "u": 0.35,
+    "pos": [
+     0.1,
+     1.75,
+     0.7
+    ],
+    "look": [
+     -0.05,
+     1.02,
+     -1.1
+    ],
+    "fov": 44,
+    "curva": "salida"
+   },
+   {
+    "u": 1,
+    "pos": [
+     0.05,
+     1.72,
+     0.55
+    ],
+    "look": [
+     -0.05,
+     1.02,
+     -1.1
+    ],
+    "fov": 43
+   }
+  ],
+  "dof": {
+   "cInf": 7,
+   "foco": [
+    -0.05,
+    1.04,
+    -1.08
+   ]
+  },
+  "zooms": [
+   {
+    "f": 374,
+    "k": 0.2,
+    "foco": "cara:lindberg"
+   }
+  ],
+  "hora": "noche",
+  "insertos": [
+   {
+    "a": 345,
+    "b": 398,
+    "tipo": "mapa",
+    "titulo": "New York State",
+    "pasos": [
+     {
+      "f": 346
+     },
+     {
+      "f": 374,
+      "texto": "Agloe",
+      "sub": "(fake town)"
+     }
+    ]
+   }
+  ]
+ },
+ "t5": {
+  "variante": 3,
+  "camara": [
+   {
+    "u": 0,
+    "pos": [
+     -0.2,
+     1.6,
+     5.6
+    ],
+    "look": [
+     0.6,
+     1.9,
+     -3.5
+    ],
+    "fov": 48
+   },
+   {
+    "u": 1,
+    "pos": [
+     -0.1,
+     1.6,
+     4.8
+    ],
+    "look": [
+     0.6,
+     1.9,
+     -3.5
+    ],
+    "fov": 47
+   }
+  ],
+  "dof": {
+   "cInf": 4,
+   "foco": [
+    -0.9,
+    2.0,
+    -1.9
+   ]
+  },
+  "zooms": [
+   {
+    "f": 503,
+    "k": 0.14,
+    "foco": [
+     -0.9,
+     2.3,
+     -1.86
+    ]
+   }
+  ],
+  "hora": "noche"
+ },
+ "t6": {
+  "variante": 3,
+  "actores": {
+   "lindberg": {
+    "x": -0.5,
+    "z": -1.75,
+    "mira": 1
+   },
+   "alpers": {
+    "x": 0.6,
+    "z": -1.75,
+    "mira": -1
+   }
+  },
+  "camara": [
+   {
+    "u": 0,
+    "pos": [
+     0.5,
+     1.55,
+     1.7
+    ],
+    "look": [
+     0.2,
+     1.25,
+     -1.4
+    ],
+    "fov": 44
+   },
+   {
+    "u": 1,
+    "pos": [
+     0.3,
+     1.5,
+     1.25
+    ],
+    "look": [
+     0.15,
+     1.25,
+     -1.4
+    ],
+    "fov": 43
+   }
+  ],
+  "dof": {
+   "cInf": 9,
+   "foco": [
+    0.6,
+    1.45,
+    -1.75
+   ]
+  },
+  "zooms": [
+   {
+    "f": 527,
+    "k": 0.12,
+    "hasta": 573,
+    "foco": "cara:alpers"
+   },
+   {
+    "f": 580,
+    "k": 0.16,
+    "foco": "cara:alpers"
+   }
+  ],
+  "lineas": [
+   {
+    "f": 580,
+    "d": 18
+   }
+  ],
+  "hora": "noche",
+  "insertos": [
+   {
+    "a": 552,
+    "b": 597,
+    "tipo": "mapa",
+    "titulo": "Rival Map Co.",
+    "pasos": [
+     {
+      "f": 553,
+      "texto": "Agloe"
+     },
+     {
+      "f": 578,
+      "sello": "STOLEN!"
+     }
+    ]
+   }
+  ]
+ },
+ "t7": {
+  "variante": 1,
+  "actores": {
+   "lindberg": {
+    "x": -1.15,
+    "z": -1.3,
+    "mira": 1
+   },
+   "alpers": {
+    "x": 1.15,
+    "z": -1.3,
+    "mira": -1
+   }
+  },
+  "camara": [
+   {
+    "u": 0,
+    "pos": [
+     0.0,
+     1.7,
+     3.6
+    ],
+    "look": [
+     0.15,
+     1.8,
+     -2.5
+    ],
+    "fov": 46
+   },
+   {
+    "u": 1,
+    "pos": [
+     0.45,
+     1.85,
+     2.5
+    ],
+    "look": [
+     0.7,
+     2.0,
+     -2.5
+    ],
+    "fov": 44
+   }
+  ],
+  "dof": {
+   "cInf": 6,
+   "foco": [
+    0.75,
+    2.1,
+    -2.45
+   ]
+  },
+  "zooms": [
+   {
+    "f": 636,
+    "k": 0.16,
+    "hasta": 666,
+    "foco": "cara:alpers"
+   },
+   {
+    "f": 668,
+    "k": 0.14,
+    "foco": "cara:lindberg"
+   }
+  ],
+  "quitarEfectos": true,
+  "insertos": [
+   {
+    "a": 640,
+    "b": 668,
+    "tipo": "mapa",
+    "titulo": "Road Atlas 1937",
+    "pasos": [
+     {
+      "f": 641
+     },
+     {
+      "f": 651,
+      "texto": "Agloe"
+     }
+    ]
+   }
+  ]
+ },
+ "t8": {
+  "variante": 2,
+  "actores": {
+   "lindberg": {
+    "x": -0.45,
+    "z": -1.7,
+    "mira": 1
+   },
+   "alpers": {
+    "x": 0.5,
+    "z": -1.75,
+    "mira": -1
+   }
+  },
+  "camara": [
+   {
+    "u": 0,
+    "pos": [
+     -0.35,
+     0.72,
+     2.9
+    ],
+    "look": [
+     0,
+     1.5,
+     -1.6
+    ],
+    "fov": 50,
+    "giro": 8.0
+   },
+   {
+    "u": 1,
+    "pos": [
+     0,
+     0.85,
+     2.0
+    ],
+    "look": [
+     0,
+     1.45,
+     -1.6
+    ],
+    "fov": 46,
+    "giro": 4.0
+   }
+  ],
+  "dof": {
+   "cInf": 8,
+   "foco": [
+    -0.45,
+    1.45,
+    -1.7
+   ]
+  },
+  "zooms": [
+   {
+    "f": 697,
+    "k": 0.2,
+    "hasta": 751,
+    "foco": "cara:lindberg"
+   },
+   {
+    "f": 754,
+    "k": 0.12,
+    "foco": "cara:alpers"
+   }
+  ],
+  "quitarEfectos": true,
+  "lineas": [
+   {
+    "f": 697,
+    "d": 24
+   }
+  ],
+  "insertos": [
+   {
+    "a": 738,
+    "b": 778,
+    "tipo": "papel",
+    "titulo": "Notice",
+    "pasos": [
+     {
+      "f": 739,
+      "texto": "You copied our fake town!"
+     },
+     {
+      "f": 752,
+      "sello": "We will sue"
+     }
+    ]
+   }
+  ]
+ },
+ "t9": {
+  "variante": 2,
+  "actores": {
+   "lindberg": {
+    "x": -0.45,
+    "z": -1.7,
+    "mira": 1
+   },
+   "alpers": {
+    "x": 0.5,
+    "z": -1.75,
+    "mira": -1
+   }
+  },
+  "camara": [
+   {
+    "u": 0,
+    "pos": [
+     0,
+     0.85,
+     2.0
+    ],
+    "look": [
+     0,
+     1.45,
+     -1.6
+    ],
+    "fov": 46
+   },
+   {
+    "u": 1,
+    "pos": [
+     0.25,
+     1.6,
+     2.45
+    ],
+    "look": [
+     0.05,
+     1.25,
+     -1.5
+    ],
+    "fov": 44,
+    "curva": "salida"
+   }
+  ],
+  "dof": {
+   "cInf": 8,
+   "foco": [
+    0,
+    1.45,
+    -1.7
+   ]
+  },
+  "zooms": [
+   {
+    "f": 838,
+    "k": 0.14,
+    "foco": "cara:lindberg"
+   }
+  ],
+  "insertos": [
+   {
+    "a": 812,
+    "b": 852,
+    "tipo": "papel",
+    "titulo": "Case file",
+    "pasos": [
+     {
+      "f": 813,
+      "texto": "Agloe = fake"
+     },
+     {
+      "f": 838,
+      "sello": "Easy case"
+     }
+    ]
+   }
+  ]
+ },
+ "t10": {
+  "variante": 1,
+  "actores": {
+   "tendero": {
+    "x": 2.2,
+    "z": -0.9,
+    "mira": 0
+   }
+  },
+  "camara": [
+   {
+    "u": 0,
+    "pos": [
+     -0.2,
+     1.6,
+     5.2
+    ],
+    "look": [
+     0.6,
+     1.9,
+     -3.5
+    ],
+    "fov": 48
+   },
+   {
+    "u": 0.45,
+    "pos": [
+     3.0,
+     1.7,
+     5.7
+    ],
+    "look": [
+     3.0,
+     2.6,
+     -3.4
+    ],
+    "fov": 50,
+    "curva": "salida"
+   },
+   {
+    "u": 1,
+    "pos": [
+     2.7,
+     1.65,
+     5.0
+    ],
+    "look": [
+     2.5,
+     2.4,
+     -3.4
+    ],
+    "fov": 50
+   }
+  ],
+  "dof": {
+   "cInf": 5,
+   "foco": [
+    2.2,
+    1.4,
+    -0.9
+   ]
+  },
+  "zooms": [
+   {
+    "f": 866,
+    "k": 0.14,
+    "hasta": 956,
+    "foco": "cara:tendero"
+   },
+   {
+    "f": 957,
+    "k": 0.1,
+    "hasta": 1000,
+    "foco": [
+     3.0,
+     4.1,
+     -3.28
+    ]
+   },
+   {
+    "f": 1003,
+    "k": 0.14,
+    "foco": "cara:tendero"
+   }
+  ],
+  "lineas": [
+   {
+    "f": 901,
+    "d": 20
+   }
+  ],
+  "insertos": [
+   {
+    "a": 1022,
+    "b": 1058,
+    "tipo": "mapa",
+    "titulo": "New York State",
+    "pasos": [
+     {
+      "f": 1023,
+      "texto": "Agloe",
+      "sub": "pop. 2"
+     }
+    ]
+   }
+  ]
+ },
+ "t11": {
+  "variante": 1,
+  "actores": {
+   "tendero": {
+    "x": 0.7,
+    "z": -0.9,
+    "mira": -1
+   }
+  },
+  "camara": [
+   {
+    "u": 0,
+    "pos": [
+     3.6,
+     1.55,
+     3.6
+    ],
+    "look": [
+     -0.2,
+     1.8,
+     -1.8
+    ],
+    "fov": 46
+   },
+   {
+    "u": 1,
+    "pos": [
+     3.1,
+     1.55,
+     3.0
+    ],
+    "look": [
+     -0.2,
+     1.8,
+     -1.8
+    ],
+    "fov": 45
+   }
+  ],
+  "dof": {
+   "cInf": 6,
+   "foco": [
+    0.7,
+    1.4,
+    -0.9
+   ]
+  },
+  "zooms": [
+   {
+    "f": 1137,
+    "k": 0.14,
+    "hasta": 1176,
+    "foco": "cara:tendero"
+   },
+   {
+    "f": 1193,
+    "k": 0.16,
+    "foco": "cara:tendero"
+   }
+  ]
+ },
+ "t12": {
+  "variante": 1,
+  "actores": {
+   "rival": {
+    "x": 0.62,
+    "z": -1.3,
+    "mira": -1,
+    "globo": "sudor",
+    "globoF": 1232
+   },
+   "lindberg": {
+    "x": -0.62,
+    "z": -1.3,
+    "mira": 1
+   }
+  },
+  "camara": [
+   {
+    "u": 0,
+    "pos": [
+     0.1,
+     3.3,
+     3.1
+    ],
+    "look": [
+     0.05,
+     1.15,
+     -1.3
+    ],
+    "fov": 46,
+    "giro": -7.0
+   },
+   {
+    "u": 1,
+    "pos": [
+     0,
+     2.5,
+     2.4
+    ],
+    "look": [
+     0.0,
+     1.25,
+     -1.3
+    ],
+    "fov": 44,
+    "giro": -4.0
+   }
+  ],
+  "dof": {
+   "cInf": 7,
+   "foco": [
+    0.62,
+    1.45,
+    -1.3
+   ]
+  },
+  "zooms": [
+   {
+    "f": 1280,
+    "k": 0.14,
+    "hasta": 1326,
+    "foco": "cara:rival"
+   },
+   {
+    "f": 1329,
+    "k": 0.12,
+    "foco": "cara:lindberg"
+   }
+  ],
+  "hora": "atardecer",
+  "insertos": [
+   {
+    "a": 1262,
+    "b": 1302,
+    "tipo": "periodico",
+    "titulo": "The Catskill Courier",
+    "pasos": [
+     {
+      "f": 1263,
+      "texto": "Agloe is real!",
+      "sub": "Map company: the town exists now"
+     }
+    ]
+   }
+  ]
+ },
+ "t13": {
+  "variante": 2,
+  "actores": {
+   "tendero": {
+    "x": 2.2,
+    "z": -0.9,
+    "mira": 0
+   }
+  },
+  "camara": [
+   {
+    "u": 0,
+    "pos": [
+     2.6,
+     1.6,
+     4.2
+    ],
+    "look": [
+     2.4,
+     2.1,
+     -3.0
+    ],
+    "fov": 48
+   },
+   {
+    "u": 1,
+    "pos": [
+     3.0,
+     1.75,
+     6.2
+    ],
+    "look": [
+     3.0,
+     2.6,
+     -3.4
+    ],
+    "fov": 50
+   }
+  ],
+  "dof": {
+   "cInf": 5,
+   "foco": [
+    2.2,
+    1.4,
+    -0.9
+   ]
+  },
+  "zooms": [
+   {
+    "f": 1384,
+    "k": 0.12,
+    "hasta": 1457,
+    "foco": [
+     3.0,
+     2.05,
+     -3.31
+    ]
+   },
+   {
+    "f": 1460,
+    "k": 0.15,
+    "foco": "cara:tendero"
+   }
+  ],
+  "hora": "atardecer",
+  "insertos": [
+   {
+    "a": 1436,
+    "b": 1483,
+    "tipo": "mapa",
+    "titulo": "New York State",
+    "pasos": [
+     {
+      "f": 1437,
+      "texto": "Agloe"
+     },
+     {
+      "f": 1450,
+      "tachar": true
+     },
+     {
+      "f": 1460,
+      "sello": "FAKE"
+     }
+    ]
+   }
+  ]
+ }
+}

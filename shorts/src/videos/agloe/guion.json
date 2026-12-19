@@ -1,0 +1,344 @@
+{
+ "titulo": "The Fake Town That Became Real (Agloe, 1930s)",
+ "fuentes": [
+  "Wikipedia, 'Agloe, New York': a paper town (copyright trap) created in the 1930s by Otto G. Lindberg and Ernest Alpers of the General Drafting Company, its name a scramble of their initials, placed at a dirt-road intersection in the Catskills (Delaware County, NY) on the road map Esso distributed; when Agloe later appeared on a Rand McNally map, Esso/General Drafting accused it of copying, but a general store had been built there and named Agloe General Store after the map, and Rand McNally said it took the name from Delaware County records, so the place had become real; the store later closed and Agloe stayed on maps until the 1990s. https://en.wikipedia.org/wiki/Agloe,_New_York",
+  "NPR, Robert Krulwich, 'An Imaginary Town Becomes Real, Then Not. True Story' (18-03-2014): Lindberg and Alpers invented Agloe as a trap for copycats; years later it showed up on a Rand McNally map and they threatened to sue; the owners of a store at that spot had named it Agloe because they saw the name on the Esso map. https://www.npr.org/blogs/krulwich/2014/03/18/290236647/an-imaginary-town-becomes-real-then-not-true-story",
+  "Big Think, Strange Maps #643 'Agloe: the paper town stronger than fiction': Rand McNally had obtained Agloe from county records; the store made the 'town' real. https://bigthink.com/strange-maps/643-agloe-the-paper-town-stronger-than-fiction/",
+  "Gizmodo, 'Why did this non-existent town show up on maps of New York?' and Atlas Obscura, 'Agloe, New York': the copyright trap, the Agloe General Store and Rand McNally's defence; the store eventually went out of business. https://gizmodo.com/why-did-this-non-existent-town-show-up-on-maps-of-new-y-1521404097 · https://atlasobscura.com/places/agloe-new-york",
+  "Disputed details left out of the script: a claim that the case reached the US Supreme Court (only one source), whether Google Maps still shows Agloe (sources disagree), and local accounts that the building was a fishing lodge rather than a store (weakly sourced)."
+ ],
+ "personajes": [
+  {
+   "id": "lindberg",
+   "nombre": "Otto Lindberg",
+   "papel": "hombre",
+   "rasgos": {
+    "pelo": "corto",
+    "colorPelo": "#2a221c",
+    "cara": "gafas",
+    "chaqueta": "#34507a",
+    "pantalon": "#2a3446",
+    "botones": "#d8c8a0",
+    "zapatos": "#1f1a17",
+    "cuello": "#f4efe4",
+    "solapas": true,
+    "corbata": "#b8322c",
+    "panuelo": "#f4efe4",
+    "piel": "#f8f3ee"
+   }
+  },
+  {
+   "id": "alpers",
+   "nombre": "Ernest Alpers",
+   "papel": "hombre",
+   "rasgos": {
+    "pelo": "corto",
+    "colorPelo": "#b07a3a",
+    "chaqueta": "#8a5a34",
+    "pantalon": "#3a3440",
+    "botones": "#e8d8b0",
+    "zapatos": "#2a1f18",
+    "cuello": "#f4efe4",
+    "solapas": true,
+    "pajarita": "#2a4a7a",
+    "sombrero": "fedora",
+    "colorSombrero": "#5a4632",
+    "piel": "#f8f3ee"
+   }
+  },
+  {
+   "id": "tendero",
+   "nombre": "Store owner",
+   "papel": "hombre",
+   "rasgos": {
+    "robusto": true,
+    "sombrero": "gorra",
+    "colorSombrero": "#7a3a2a",
+    "chaqueta": "#c8423a",
+    "pantalon": "#3a5a8a",
+    "cara": "bigote",
+    "colorPelo": "#5a3a24",
+    "zapatos": "#3a2a1f",
+    "cuello": "#f4efe4",
+    "delantal": "#f1ece0",
+    "piel": "#f8f3ee"
+   }
+  },
+  {
+   "id": "rival",
+   "nombre": "Rand McNally man",
+   "papel": "hombre",
+   "rasgos": {
+    "pelo": "corto",
+    "colorPelo": "#4a3a2a",
+    "chaqueta": "#3a3a40",
+    "pantalon": "#26262c",
+    "cara": "bigote",
+    "botones": "#e8c45a",
+    "zapatos": "#1a1a1a",
+    "cuello": "#f4efe4",
+    "solapas": true,
+    "corbata": "#2a2a30",
+    "sombrero": "fedora",
+    "colorSombrero": "#2a2a30",
+    "piel": "#f8f3ee"
+   }
+  }
+ ],
+ "frases": [
+  {
+   "texto": "Two mapmakers invented a town that didn't exist…",
+   "beat": "gancho",
+   "lugar": "mapas",
+   "actuan": [
+    {
+     "id": "lindberg",
+     "accion": "senalar",
+     "expr": "evil"
+    },
+    {
+     "id": "alpers",
+     "accion": "quieto",
+     "expr": "grin"
+    }
+   ],
+   "plano": "medio",
+   "golpe": "town",
+   "hora": "dia",
+   "clima": "despejado"
+  },
+  {
+   "texto": "and then somebody opened a store in it.",
+   "beat": "gancho",
+   "lugar": "agloe",
+   "actuan": [
+    {
+     "id": "tendero",
+     "accion": "saludar",
+     "expr": "proud"
+    }
+   ],
+   "plano": "medio",
+   "corte": true,
+   "golpe": "store",
+   "hora": "dia",
+   "clima": "despejado"
+  },
+  {
+   "texto": "New York, the 1930s. Two mapmakers are tired of rivals copying their maps.",
+   "beat": "lugar",
+   "lugar": "mapas",
+   "actuan": [
+    {
+     "id": "lindberg",
+     "accion": "hablar",
+     "expr": "angry",
+     "globo": "enfado"
+    },
+    {
+     "id": "alpers",
+     "accion": "quieto",
+     "expr": "stern"
+    }
+   ],
+   "plano": "medio",
+   "corte": true,
+   "cifra": {
+    "texto": "1930s",
+    "palabra": "1930s"
+   },
+   "hora": "dia",
+   "clima": "despejado"
+  },
+  {
+   "texto": "So they hide a trap: a fake town called Agloe, on an empty dirt road.",
+   "beat": "escalada",
+   "lugar": "mapas",
+   "actuan": [
+    {
+     "id": "lindberg",
+     "accion": "senalar",
+     "expr": "evil"
+    },
+    {
+     "id": "alpers",
+     "accion": "pensar",
+     "expr": "grin"
+    }
+   ],
+   "plano": "medio",
+   "hora": "dia",
+   "clima": "despejado"
+  },
+  {
+   "texto": "No houses. No people. Just a name.",
+   "beat": "escalada",
+   "lugar": "agloe",
+   "actuan": [],
+   "plano": "general",
+   "corte": true,
+   "hora": "dia",
+   "clima": "despejado"
+  },
+  {
+   "texto": "If Agloe appears on another map, it's stolen.",
+   "beat": "escalada",
+   "lugar": "mapas",
+   "actuan": [
+    {
+     "id": "alpers",
+     "accion": "senalar",
+     "expr": "determined",
+     "globo": "idea"
+    },
+    {
+     "id": "lindberg",
+     "accion": "quieto",
+     "expr": "grin"
+    }
+   ],
+   "plano": "medio",
+   "corte": true,
+   "hora": "dia",
+   "clima": "despejado"
+  },
+  {
+   "texto": "Years later, it shows up on a map from Rand McNally.",
+   "beat": "rompe",
+   "lugar": "mapas",
+   "actuan": [
+    {
+     "id": "alpers",
+     "accion": "asustarse",
+     "expr": "shock",
+     "globo": "exclamacion"
+    },
+    {
+     "id": "lindberg",
+     "accion": "asustarse",
+     "expr": "shock"
+    }
+   ],
+   "plano": "medio",
+   "corte": true,
+   "golpe": "shows",
+   "hora": "dia",
+   "clima": "despejado"
+  },
+  {
+   "texto": "Caught red-handed! They threaten to sue.",
+   "beat": "rompe",
+   "lugar": "mapas",
+   "actuan": [
+    {
+     "id": "lindberg",
+     "accion": "hablar",
+     "expr": "furious",
+     "globo": "enfado"
+    },
+    {
+     "id": "alpers",
+     "accion": "senalar",
+     "expr": "angry"
+    }
+   ],
+   "plano": "medio",
+   "golpe": "caught",
+   "hora": "dia",
+   "clima": "despejado",
+   "corte": true
+  },
+  {
+   "texto": "Luckily, Agloe is fake. Easy case.",
+   "beat": "suerte",
+   "lugar": "mapas",
+   "actuan": [
+    {
+     "id": "lindberg",
+     "accion": "celebrar",
+     "expr": "laugh"
+    },
+    {
+     "id": "alpers",
+     "accion": "celebrar",
+     "expr": "grin"
+    }
+   ],
+   "plano": "medio",
+   "hora": "dia",
+   "clima": "despejado"
+  },
+  {
+   "texto": "Unluckily… it's not fake anymore. Someone built a store at that crossroads and named it Agloe, because the map said so.",
+   "beat": "desgracia",
+   "lugar": "agloe",
+   "actuan": [
+    {
+     "id": "tendero",
+     "accion": "saludar",
+     "expr": "proud"
+    }
+   ],
+   "plano": "medio",
+   "corte": true,
+   "golpe": "unluckily",
+   "hora": "dia",
+   "clima": "despejado"
+  },
+  {
+   "texto": "Here's the thing: a map is supposed to copy the world. This time, the world copied the map.",
+   "beat": "giro",
+   "lugar": "agloe",
+   "actuan": [
+    {
+     "id": "tendero",
+     "accion": "senalar",
+     "expr": "grin"
+    }
+   ],
+   "plano": "medio",
+   "corte": true,
+   "hora": "dia",
+   "clima": "despejado"
+  },
+  {
+   "texto": "So Rand McNally says the town is real now… and nobody copied anything.",
+   "beat": "consecuencia",
+   "lugar": "mapas",
+   "actuan": [
+    {
+     "id": "rival",
+     "accion": "encogerse",
+     "expr": "smile_closed"
+    },
+    {
+     "id": "lindberg",
+     "accion": "quieto",
+     "expr": "confused",
+     "globo": "interrogacion"
+    }
+   ],
+   "plano": "medio",
+   "corte": true,
+   "hora": "dia",
+   "clima": "despejado"
+  },
+  {
+   "texto": "Then the store closed… and Agloe went back to being fake.",
+   "beat": "remate",
+   "lugar": "agloe",
+   "actuan": [
+    {
+     "id": "tendero",
+     "accion": "quieto",
+     "expr": "sad",
+     "globo": "puntos"
+    }
+   ],
+   "plano": "medio",
+   "corte": true,
+   "hora": "dia",
+   "clima": "despejado"
+  }
+ ]
+}

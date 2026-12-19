@@ -1,0 +1,492 @@
+:root {
+  --fondo: #14151f;
+  --panel: #1e2030;
+  --panel2: #272a3d;
+  --texto: #eceaf2;
+  --suave: #a7a5b8;
+  --acento: #ffd84a;
+  --acento2: #ff7a59;
+  --borde: #34374d;
+  color-scheme: dark;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+* {
+  box-sizing: border-box;
+}
+html,
+body {
+  margin: 0;
+  background: var(--fondo);
+  color: var(--texto);
+}
+button,
+select,
+input,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+.cabecera {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 12px 18px;
+  border-bottom: 1px solid var(--borde);
+  background: var(--panel);
+}
+.cabecera h1 {
+  font-size: 20px;
+  margin: 0;
+  color: var(--acento);
+}
+.cabecera .sub {
+  color: var(--suave);
+  font-size: 14px;
+}
+.cuerpo {
+  display: flex;
+  gap: 18px;
+  padding: 16px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.col-video {
+  flex: 0 1 420px;
+  min-width: 280px;
+}
+.col-panel {
+  flex: 1 1 340px;
+  max-width: 620px;
+  background: var(--panel);
+  border: 1px solid var(--borde);
+  border-radius: 12px;
+  padding: 14px 16px;
+}
+.col-panel h2 {
+  margin: 0 0 4px;
+  font-size: 18px;
+}
+.nota {
+  color: var(--suave);
+  font-size: 13px;
+  margin: 2px 0;
+}
+.reproductor {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.pantalla {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  background: #000;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--borde);
+}
+.pantalla .lienzo {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.pantalla .aviso {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: rgba(10, 10, 18, 0.75);
+  font-size: 15px;
+  z-index: 2;
+}
+.controles {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.controles input[type='range'] {
+  flex: 1;
+  accent-color: var(--acento);
+}
+.controles.pequeno {
+  font-size: 13px;
+  flex-wrap: wrap;
+}
+.tiempo {
+  font-variant-numeric: tabular-nums;
+  color: var(--suave);
+  font-size: 13px;
+  white-space: nowrap;
+}
+.btn {
+  background: var(--panel2);
+  border: 1px solid var(--borde);
+  border-radius: 8px;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+.btn:hover:not(:disabled) {
+  border-color: var(--acento);
+}
+.btn:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.btn.grande {
+  width: 48px;
+  height: 40px;
+  font-size: 16px;
+}
+.btn.primario {
+  background: var(--acento);
+  color: #1a1408;
+  border-color: var(--acento);
+  font-weight: 700;
+}
+select {
+  background: var(--panel2);
+  border: 1px solid var(--borde);
+  border-radius: 6px;
+  padding: 3px 6px;
+}
+.tomas {
+  padding-left: 0;
+  list-style: none;
+  margin: 10px 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.tomas li {
+  background: var(--panel2);
+  border: 1px solid transparent;
+  border-radius: 8px;
+  padding: 7px 10px;
+  font-size: 14px;
+}
+.tomas li.activa {
+  border-color: var(--acento);
+}
+@media (max-width: 700px) {
+  .cuerpo {
+    padding: 10px;
+  }
+  .col-video {
+    flex-basis: 100%;
+  }
+}
+
+/* ---------- Fase B: inicio, crear, editor, ajustes ---------- */
+main {
+  flex: 1;
+}
+.espacio {
+  flex: 1;
+}
+.fila {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 6px 0;
+}
+.fila.envuelve {
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.fila h2 {
+  margin: 0;
+}
+.marca {
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+.menu {
+  display: flex;
+  gap: 6px;
+}
+.btn.activo {
+  border-color: var(--acento);
+  color: var(--acento);
+}
+.btn.mini {
+  padding: 2px 8px;
+  font-size: 13px;
+}
+.enlace {
+  background: none;
+  border: 0;
+  padding: 0;
+  color: var(--acento);
+  text-decoration: underline;
+  cursor: pointer;
+}
+.panel {
+  max-width: 760px;
+  margin: 16px auto;
+  background: var(--panel);
+  border: 1px solid var(--borde);
+  border-radius: 12px;
+  padding: 16px 18px;
+}
+.panel h2 {
+  margin: 0 0 8px;
+  font-size: 20px;
+}
+.panel h3 {
+  margin: 14px 0 2px;
+  font-size: 16px;
+  color: var(--acento);
+}
+input:not([type]),
+input[type='text'],
+input[type='password'],
+textarea {
+  width: 100%;
+  background: var(--panel2);
+  border: 1px solid var(--borde);
+  border-radius: 8px;
+  padding: 7px 9px;
+}
+input[type='color'] {
+  width: 34px;
+  height: 26px;
+  padding: 0 2px;
+  border: 1px solid var(--borde);
+  border-radius: 6px;
+  background: var(--panel2);
+  vertical-align: middle;
+}
+textarea {
+  resize: vertical;
+  line-height: 1.4;
+}
+input:focus,
+textarea:focus,
+select:focus {
+  outline: 2px solid var(--acento);
+  outline-offset: -1px;
+}
+.campos {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 10px 0;
+}
+.campos > label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 14px;
+}
+.campos ul {
+  margin: 0;
+  padding-left: 18px;
+}
+.pestanas {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+  border-bottom: 1px solid var(--borde);
+  margin: 10px 0 6px;
+}
+.pestana {
+  background: none;
+  border: 0;
+  border-bottom: 3px solid transparent;
+  padding: 7px 10px;
+  cursor: pointer;
+  color: var(--suave);
+}
+.pestana.activa {
+  color: var(--texto);
+  border-bottom-color: var(--acento);
+}
+.aviso-texto {
+  background: #3a2f12;
+  border: 1px solid #6b5520;
+  border-radius: 8px;
+  padding: 8px 10px;
+  margin: 0;
+  font-size: 14px;
+}
+.error {
+  color: #ff8a7a;
+  font-size: 14px;
+}
+.opcion {
+  display: grid !important;
+  grid-template-columns: auto 1fr;
+  column-gap: 8px;
+  background: var(--panel2);
+  border: 1px solid transparent;
+  border-radius: 8px;
+  padding: 8px 10px;
+  cursor: pointer;
+}
+.opcion .nota {
+  grid-column: 2;
+}
+.opcion.activa {
+  border-color: var(--acento);
+}
+/* inicio */
+.historias {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 8px;
+}
+.historias li {
+  display: flex;
+  align-items: stretch;
+  background: var(--panel2);
+  border: 1px solid var(--borde);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.historia {
+  flex: 1;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  text-align: left;
+  background: none;
+  border: 0;
+  padding: 8px 10px;
+  cursor: pointer;
+}
+.historia > span {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.historia:hover strong {
+  color: var(--acento);
+}
+.acciones {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
+  padding: 6px;
+}
+.vacio {
+  text-align: center;
+  padding: 20px 10px;
+}
+/* editor */
+.col-panel .titulo {
+  font-weight: 700;
+  font-size: 16px;
+}
+.frases {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 72vh;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+.frase {
+  background: var(--panel2);
+  border: 1px solid transparent;
+  border-radius: 10px;
+  padding: 6px 10px 8px;
+}
+.frase.activa {
+  border-color: var(--acento);
+}
+.frase textarea {
+  margin: 2px 0;
+}
+.frase select,
+.frase input.corto {
+  font-size: 13px;
+}
+.frase input.corto {
+  width: auto;
+  flex: 1 1 120px;
+  padding: 3px 7px;
+}
+.frase .actor {
+  border-top: 1px dashed var(--borde);
+  padding-top: 6px;
+}
+.check,
+.color {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 13px;
+  color: var(--suave);
+  cursor: pointer;
+}
+.reparto {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.ficha {
+  display: flex;
+  gap: 10px;
+  background: var(--panel2);
+  border-radius: 10px;
+  padding: 8px 10px;
+}
+.ficha .campos {
+  flex: 1;
+  margin: 0;
+  gap: 0;
+}
+.ficha select {
+  font-size: 13px;
+}
+.miniatura {
+  flex: none;
+  background: radial-gradient(circle at 50% 40%, #3b3f5c, #23253a);
+  border-radius: 8px;
+}
+.historia .miniatura {
+  background: radial-gradient(circle at 50% 40%, #44486a, #2a2c44);
+}
+.col-panel .tomas li {
+  cursor: pointer;
+}
+@media (max-width: 700px) {
+  .cabecera .sub {
+    display: none;
+  }
+  .panel {
+    margin: 10px;
+    padding: 12px;
+  }
+  .frases {
+    max-height: none;
+  }
+  .ficha {
+    flex-direction: column;
+    align-items: center;
+  }
+  .ficha .campos {
+    width: 100%;
+  }
+}
+.btn.peligro {
+  background: #7a2320;
+  border-color: #b8423b;
+  color: #fff;
+}
+.menu claude-share {
+  --claude-height: 34px;
+  --claude-radius: 8px;
+}

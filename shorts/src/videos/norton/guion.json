@@ -1,0 +1,527 @@
+{
+ "titulo": "Emperor Norton (1859)",
+ "fuentes": [
+  "Wikipedia, 'Emperor Norton': Joshua Norton lost his fortune after buying a shipload of Peruvian rice in 1852 to corner the market, then other rice shipments arrived and prices collapsed; bankrupt by 1858; on September 17, 1859 the San Francisco Bulletin printed his proclamation as 'Emperor of these United States'; in October 1859 he decreed Congress abolished; he wore a blue uniform given by officers at the Presidio; issued his own scrip, honored by local businesses; arrested in 1867 for 'lunacy', released by the police chief, after which police saluted him; 1872 decrees ordered a bridge between Oakland and San Francisco; died January 8, 1880.",
+  "Mental Floss, 'Retrobituaries: Emperor Norton': the police chief released him with an apology and ordered police to salute him.",
+  "Big Think / VOA Learning English / RV Travel: restaurants let him eat for free (some displayed 'by appointment to the Emperor' plaques); theaters reserved seats for him on opening nights; his scrip was accepted by local businesses and restaurants.",
+  "SF Museum (sfmuseum.org) and NBC Bay Area: funeral attended by thousands (estimates 10,000 to 30,000); his proposed bridge was built as the San Francisco–Oakland Bay Bridge, completed in 1936 (64 years after 1872)."
+ ],
+ "personajes": [
+  {
+   "id": "norton",
+   "nombre": "Emperor Norton",
+   "papel": "hombre",
+   "rasgos": {
+    "sombrero": "chistera",
+    "colorSombrero": "#2a2630",
+    "chaqueta": "#24305a",
+    "pantalon": "#2a2a34",
+    "botones": "#e8c45a",
+    "cinturon": "#e8c45a",
+    "cara": "barba",
+    "colorPelo": "#4a3a2a",
+    "robusto": true,
+    "extra": "espada"
+   }
+  },
+  {
+   "id": "norton_civil",
+   "nombre": "Joshua Norton",
+   "papel": "hombre",
+   "rasgos": {
+    "sombrero": "chistera",
+    "colorSombrero": "#2a2630",
+    "chaqueta": "#3a3440",
+    "pantalon": "#2a2a34",
+    "botones": "#d9d6d2",
+    "cara": "barba",
+    "colorPelo": "#4a3a2a",
+    "robusto": true
+   }
+  },
+  {
+   "id": "editor",
+   "nombre": "Newspaper editor",
+   "papel": "hombre",
+   "rasgos": {
+    "sombrero": "gorra",
+    "colorSombrero": "#2f6a4a",
+    "chaqueta": "#e8e0cc",
+    "pantalon": "#3a3440",
+    "cara": "gafas",
+    "colorPelo": "#8a5a2b"
+   }
+  },
+  {
+   "id": "camarero",
+   "nombre": "Waiter",
+   "papel": "hombre",
+   "rasgos": {
+    "chaqueta": "#f4f1ea",
+    "pantalon": "#2a2a30",
+    "cara": "bigote",
+    "colorPelo": "#1f1a17",
+    "botones": "#2a2530"
+   }
+  },
+  {
+   "id": "oficial",
+   "nombre": "Army officer",
+   "papel": "hombre",
+   "rasgos": {
+    "sombrero": "militar",
+    "colorSombrero": "#24305a",
+    "chaqueta": "#2a3a6a",
+    "pantalon": "#6a7a9a",
+    "botones": "#e8c45a",
+    "cara": "bigote",
+    "colorPelo": "#b5442a"
+   }
+  },
+  {
+   "id": "policia",
+   "nombre": "Policeman",
+   "papel": "hombre",
+   "rasgos": {
+    "sombrero": "policia",
+    "colorSombrero": "#1f2a44",
+    "chaqueta": "#22305a",
+    "pantalon": "#1f2a44",
+    "botones": "#e8c45a"
+   }
+  },
+  {
+   "id": "jefe",
+   "nombre": "Police chief",
+   "papel": "hombre",
+   "rasgos": {
+    "sombrero": "policia",
+    "colorSombrero": "#1f2a44",
+    "chaqueta": "#2c3d70",
+    "pantalon": "#1f2a44",
+    "botones": "#e8c45a",
+    "cara": "bigote",
+    "colorPelo": "#6e6660",
+    "robusto": true
+   }
+  },
+  {
+   "id": "vecino1",
+   "nombre": "Townsman",
+   "papel": "hombre",
+   "rasgos": {
+    "sombrero": "vaquero",
+    "colorSombrero": "#7a5232",
+    "chaqueta": "#7a5a3a",
+    "pantalon": "#3a3a4a",
+    "cara": "barba",
+    "colorPelo": "#5a3a22"
+   }
+  },
+  {
+   "id": "vecina1",
+   "nombre": "Townswoman",
+   "papel": "mujer",
+   "rasgos": {
+    "chaqueta": "#8a3a5a",
+    "vestido": true,
+    "sombrero": "cofia",
+    "colorSombrero": "#efe8d8",
+    "pelo": "mono",
+    "colorPelo": "#6a3f24"
+   }
+  },
+  {
+   "id": "vecino2",
+   "nombre": "Townsman",
+   "papel": "hombre",
+   "rasgos": {
+    "sombrero": "chistera",
+    "colorSombrero": "#4a4048",
+    "chaqueta": "#4f6f8f",
+    "pantalon": "#2a2a34",
+    "cara": "bigote",
+    "colorPelo": "#2a1f1a"
+   }
+  },
+  {
+   "id": "vecina2",
+   "nombre": "Townswoman",
+   "papel": "mujer",
+   "rasgos": {
+    "chaqueta": "#3f7a5a",
+    "vestido": true,
+    "sombrero": "cofia",
+    "colorSombrero": "#f4efe4",
+    "pelo": "largo",
+    "colorPelo": "#a8742e"
+   }
+  },
+  {
+   "id": "vecino3",
+   "nombre": "Townsman",
+   "papel": "hombre",
+   "rasgos": {
+    "sombrero": "gorra",
+    "colorSombrero": "#5a4a3a",
+    "chaqueta": "#a8622e",
+    "pantalon": "#4a3a2a",
+    "colorPelo": "#b5442a"
+   }
+  },
+  {
+   "id": "nino",
+   "nombre": "Birthday kid",
+   "papel": "nino",
+   "rasgos": {
+    "sombrero": "corona",
+    "colorSombrero": "#f2c94c",
+    "chaqueta": "#e2533c",
+    "pantalon": "#3b5a8a"
+   }
+  },
+  {
+   "id": "madre",
+   "nombre": "Mom",
+   "papel": "mujer",
+   "rasgos": {
+    "chaqueta": "#5a7ab8",
+    "vestido": true,
+    "pelo": "largo",
+    "colorPelo": "#3a2a1f"
+   }
+  }
+ ],
+ "frases": [
+  {
+   "texto": "In 1859, a broke businessman declared himself Emperor of the United States… and his city played along.",
+   "beat": "gancho",
+   "lugar": "sanfran",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "norton",
+     "accion": "saludar",
+     "expr": "proud"
+    },
+    {
+     "id": "vecino1",
+     "accion": "saludar",
+     "expr": "smile"
+    },
+    {
+     "id": "vecina1",
+     "accion": "saludar",
+     "expr": "laugh"
+    }
+   ],
+   "plano": "general",
+   "cifra": {
+    "texto": "1859"
+   }
+  },
+  {
+   "texto": "San Francisco. Joshua Norton had been rich, until he bet everything on rice… and the price crashed.",
+   "beat": "lugar",
+   "lugar": "muellesf",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "norton_civil",
+     "accion": "llorar",
+     "expr": "cry"
+    }
+   ],
+   "plano": "medio",
+   "golpe": "crashed",
+   "corte": true
+  },
+  {
+   "texto": "So he walked into a newspaper and named himself Emperor.",
+   "beat": "escalada",
+   "lugar": "sanfran",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "norton",
+     "accion": "hablar",
+     "expr": "determined"
+    },
+    {
+     "id": "editor",
+     "accion": "quieto",
+     "expr": "confused",
+     "globo": "interrogacion"
+    }
+   ],
+   "plano": "medio",
+   "corte": true
+  },
+  {
+   "texto": "They printed it.",
+   "beat": "escalada",
+   "lugar": "sanfran",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "editor",
+     "accion": "senalar",
+     "expr": "laugh"
+    }
+   ],
+   "plano": "primer_plano",
+   "corte": true
+  },
+  {
+   "texto": "Then he ordered Congress to shut down. Congress ignored him.",
+   "beat": "escalada",
+   "lugar": "sanfran",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "norton",
+     "accion": "senalar",
+     "expr": "angry",
+     "globo": "enfado"
+    }
+   ],
+   "plano": "medio",
+   "corte": true
+  },
+  {
+   "texto": "But San Francisco didn't. Restaurants fed him for free, theaters saved him a seat, and shops accepted his homemade money.",
+   "beat": "escalada",
+   "lugar": "sanfran",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "norton",
+     "accion": "quieto",
+     "expr": "grin"
+    },
+    {
+     "id": "camarero",
+     "accion": "saludar",
+     "expr": "smile"
+    },
+    {
+     "id": "vecino2",
+     "accion": "saludar",
+     "expr": "smile"
+    }
+   ],
+   "plano": "general",
+   "corte": true
+  },
+  {
+   "texto": "Army officers even gave him a uniform.",
+   "beat": "escalada",
+   "lugar": "sanfran",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "norton",
+     "accion": "celebrar",
+     "expr": "proud"
+    },
+    {
+     "id": "oficial",
+     "accion": "saludar",
+     "expr": "smile"
+    }
+   ],
+   "plano": "medio",
+   "corte": true
+  },
+  {
+   "texto": "Then one day, a policeman arrested him for being insane.",
+   "beat": "escalada",
+   "lugar": "sanfran",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "policia",
+     "accion": "senalar",
+     "expr": "stern"
+    },
+    {
+     "id": "norton",
+     "accion": "asustarse",
+     "expr": "shock",
+     "globo": "exclamacion"
+    }
+   ],
+   "plano": "medio",
+   "golpe": "arrested",
+   "corte": true
+  },
+  {
+   "texto": "Luckily, the whole city was outraged.",
+   "beat": "suerte",
+   "lugar": "sanfran",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "vecino1",
+     "accion": "senalar",
+     "expr": "furious",
+     "globo": "enfado"
+    },
+    {
+     "id": "vecina1",
+     "accion": "senalar",
+     "expr": "angry"
+    },
+    {
+     "id": "vecino2",
+     "accion": "senalar",
+     "expr": "angry"
+    },
+    {
+     "id": "vecina2",
+     "accion": "senalar",
+     "expr": "furious"
+    },
+    {
+     "id": "vecino3",
+     "accion": "senalar",
+     "expr": "angry"
+    }
+   ],
+   "plano": "general",
+   "corte": true
+  },
+  {
+   "texto": "Unluckily for the policeman… so was his boss. The chief let the Emperor go and apologized, and from then on, police saluted him in the street.",
+   "beat": "desgracia",
+   "lugar": "sanfran",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "jefe",
+     "accion": "saludar",
+     "expr": "nervous",
+     "globo": "sudor"
+    },
+    {
+     "id": "policia",
+     "accion": "saludar",
+     "expr": "scared"
+    },
+    {
+     "id": "norton",
+     "accion": "quieto",
+     "expr": "proud"
+    }
+   ],
+   "plano": "medio",
+   "corte": true
+  },
+  {
+   "texto": "Here's the thing: Norton was harmless, polite, and great for business. Playing along was like letting the birthday kid wear the crown.",
+   "beat": "giro",
+   "lugar": "casa",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "nino",
+     "accion": "celebrar",
+     "expr": "laugh"
+    },
+    {
+     "id": "madre",
+     "accion": "saludar",
+     "expr": "smile"
+    }
+   ],
+   "plano": "medio",
+   "corte": true
+  },
+  {
+   "texto": "In 1872, he ordered a bridge built across the bay.",
+   "beat": "escalada",
+   "lugar": "muellesf",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "norton",
+     "accion": "senalar",
+     "expr": "proud",
+     "globo": "idea"
+    }
+   ],
+   "plano": "medio",
+   "cifra": {
+    "texto": "1872",
+    "palabra": "1872"
+   },
+   "corte": true
+  },
+  {
+   "texto": "When he died, thousands of people came to his funeral.",
+   "beat": "escalada",
+   "lugar": "sanfran",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "vecino1",
+     "accion": "llorar",
+     "expr": "sad"
+    },
+    {
+     "id": "vecina1",
+     "accion": "llorar",
+     "expr": "cry"
+    },
+    {
+     "id": "vecino2",
+     "accion": "quieto",
+     "expr": "sad"
+    },
+    {
+     "id": "vecina2",
+     "accion": "quieto",
+     "expr": "sad"
+    },
+    {
+     "id": "vecino3",
+     "accion": "llorar",
+     "expr": "sad"
+    }
+   ],
+   "plano": "general",
+   "corte": true
+  },
+  {
+   "texto": "And the bridge? Sixty-four years later… they built it.",
+   "beat": "remate",
+   "lugar": "muellesf",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "norton",
+     "accion": "celebrar",
+     "expr": "laugh",
+     "globo": "corazon"
+    }
+   ],
+   "plano": "general",
+   "variante": 2,
+   "corte": true
+  }
+ ]
+}

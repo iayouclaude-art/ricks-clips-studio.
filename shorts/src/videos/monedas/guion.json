@@ -1,0 +1,340 @@
+{
+ "titulo": "Why Coins Have Ridges",
+ "fuentes": [
+  "Royal Mint, 'Behind the Design: The Milled Edge Motif' and Wikipedia 'Milled coinage' / 'Peter Blondeau': clipping was shaving metal off the edge of precious-metal coins and still spending them at face value; milled (reeded or lettered) edges were introduced from 1662 so that any shaving was immediately visible; the edge inscription DECUS ET TUTAMEN means 'an ornament and a safeguard'. https://www.royalmint.com/blogs/the-journal/the-milled-edge-motif · https://en.wikipedia.org/wiki/Milled_coinage",
+  "Federal Reserve Bank of New York, Liberty Street Economics, and Wikipedia 'Great Recoinage of 1696': by 1695 clipping had removed nearly half of the silver in England's circulating coins; the 1696 recoinage replaced them with machine-made coins with milled edges. https://libertystreeteconomics.newyorkfed.org/?p=958 · https://en.wikipedia.org/wiki/Great_Recoinage_of_1696",
+  "Newton and the Mint project (University of Oxford) and Wikipedia 'Later life of Isaac Newton': Newton became Warden of the Royal Mint in 1696, oversaw the recoinage and pursued counterfeiters. https://newtonandthemint.history.ox.ac.uk/newtons-london/newton-at-the-mint",
+  "APS News 'This Month in Physics History' and reviews of Thomas Levenson's 'Newton and the Counterfeiter' (Physics World, The Scientist): Newton went into London's taverns in disguise to gather evidence (his papers include receipts for disguises), became a justice of the peace, and successfully prosecuted 28 coiners; William Chaloner was convicted of high treason in March 1699. https://www.aps.org/publications/apsnews/201103/physicshistory.cfm · https://physicsworld.com/a/the-giant-and-the-thief/",
+  "Mental Floss 'Why Do Coins Have Ridges?' and Reader's Digest: US dimes and quarters keep reeded edges although they are no longer silver; the ridges help blind and low-vision people tell coins apart by touch. https://www.mentalfloss.com/article/28044/how-many-ridges-are-quarter-and-why-are-they-there-first-place · https://www.rd.com/article/why-coins-have-ridged-edges/"
+ ],
+ "personajes": [
+  {
+   "id": "limador",
+   "nombre": "Coin clipper",
+   "papel": "hombre",
+   "rasgos": {
+    "sombrero": "gorra",
+    "colorSombrero": "#4a3a2a",
+    "chaqueta": "#6a5a3a",
+    "pantalon": "#3a3440",
+    "cara": "barba",
+    "colorPelo": "#3a2a1f"
+   }
+  },
+  {
+   "id": "newton",
+   "nombre": "Isaac Newton",
+   "papel": "hombre",
+   "rasgos": {
+    "pelo": "rizado",
+    "colorPelo": "#d9d2c4",
+    "chaqueta": "#2a2a3a",
+    "pantalon": "#2a2a34",
+    "botones": "#e8c45a",
+    "zapatos": "#1f1a17"
+   }
+  },
+  {
+   "id": "newton_disfraz",
+   "nombre": "Isaac Newton (undercover)",
+   "papel": "hombre",
+   "rasgos": {
+    "pelo": "rizado",
+    "colorPelo": "#d9d2c4",
+    "sombrero": "gorra",
+    "colorSombrero": "#5a4636",
+    "cara": "barba",
+    "chaqueta": "#6a5040",
+    "pantalon": "#3a3440"
+   }
+  },
+  {
+   "id": "comerciante",
+   "nombre": "Merchant",
+   "papel": "hombre",
+   "rasgos": {
+    "sombrero": "tricornio",
+    "colorSombrero": "#2a2530",
+    "chaqueta": "#8a3a2a",
+    "pantalon": "#e8e0cc",
+    "cara": "bigote",
+    "colorPelo": "#6a4a2a",
+    "robusto": true,
+    "botones": "#e8c45a"
+   }
+  },
+  {
+   "id": "vendedora",
+   "nombre": "Market woman",
+   "papel": "mujer",
+   "rasgos": {
+    "sombrero": "cofia",
+    "colorSombrero": "#f4efe4",
+    "chaqueta": "#3f7a5a",
+    "vestido": true,
+    "pelo": "mono",
+    "colorPelo": "#8a5a2b"
+   }
+  },
+  {
+   "id": "acunador",
+   "nombre": "Mint worker",
+   "papel": "hombre",
+   "rasgos": {
+    "sombrero": "gorra",
+    "colorSombrero": "#3a3a40",
+    "chaqueta": "#9a8a6a",
+    "pantalon": "#4a4a52",
+    "cara": "bigote",
+    "colorPelo": "#2a1f1a"
+   }
+  },
+  {
+   "id": "nino",
+   "nombre": "Kid",
+   "papel": "nino",
+   "rasgos": {
+    "chaqueta": "#e2533c",
+    "pantalon": "#3b5a8a"
+   }
+  },
+  {
+   "id": "perro",
+   "nombre": "Dog",
+   "papel": "perro",
+   "rasgos": {
+    "chaqueta": "#3f6fb5"
+   }
+  },
+  {
+   "id": "ciego",
+   "nombre": "Man with dark glasses",
+   "papel": "hombre",
+   "rasgos": {
+    "cara": "gafas_sol",
+    "chaqueta": "#3f6fb5",
+    "pantalon": "#3b3f52",
+    "colorPelo": "#4a3426"
+   }
+  }
+ ],
+ "frases": [
+  {
+   "texto": "The ridges on your coins exist because of a crime…",
+   "beat": "gancho",
+   "lugar": "ceca",
+   "hora": "noche",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "limador",
+     "accion": "senalar",
+     "expr": "evil"
+    }
+   ],
+   "plano": "medio",
+   "golpe": "crime",
+   "voz": "[excited] The ridges on your coins exist because of a crime…"
+  },
+  {
+   "texto": "and Isaac Newton hunted the criminals.",
+   "beat": "gancho",
+   "lugar": "medieval",
+   "hora": "noche",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "newton",
+     "accion": "senalar",
+     "expr": "angry",
+     "globo": "enfado"
+    }
+   ],
+   "plano": "medio",
+   "corte": true,
+   "voz": "[dramatic] and Isaac Newton hunted the criminals."
+  },
+  {
+   "texto": "England, 1690s. Coins are real silver, worth the metal inside.",
+   "beat": "lugar",
+   "lugar": "medieval",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "comerciante",
+     "accion": "hablar",
+     "expr": "proud"
+    },
+    {
+     "id": "vendedora",
+     "accion": "quieto",
+     "expr": "smile"
+    }
+   ],
+   "plano": "medio",
+   "cifra": {
+    "texto": "1690s",
+    "palabra": "1690s"
+   },
+   "corte": true
+  },
+  {
+   "texto": "So people start shaving tiny slivers off the edges.",
+   "beat": "escalada",
+   "lugar": "ceca",
+   "hora": "noche",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "limador",
+     "accion": "senalar",
+     "expr": "grin"
+    }
+   ],
+   "plano": "medio",
+   "corte": true
+  },
+  {
+   "texto": "One coin? Nobody notices. A thousand coins? That's a free bar of silver.",
+   "beat": "escalada",
+   "lugar": "ceca",
+   "hora": "noche",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "limador",
+     "accion": "celebrar",
+     "expr": "laugh",
+     "globo": "idea"
+    }
+   ],
+   "plano": "medio",
+   "corte": true,
+   "voz": "One coin? Nobody notices. [excited] A thousand coins? That's a free bar of silver."
+  },
+  {
+   "texto": "Soon, England's coins are missing almost half their silver.",
+   "beat": "escalada",
+   "lugar": "medieval",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "comerciante",
+     "accion": "asustarse",
+     "expr": "shock",
+     "globo": "exclamacion"
+    },
+    {
+     "id": "vendedora",
+     "accion": "quieto",
+     "expr": "confused"
+    }
+   ],
+   "plano": "medio",
+   "corte": true,
+   "voz": "[shocked] Soon, England's coins are missing almost half their silver."
+  },
+  {
+   "texto": "So England makes new coins: perfectly round, with ridges on the edge. Shave one, and the missing ridges give you away.",
+   "beat": "escalada",
+   "lugar": "ceca",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "acunador",
+     "accion": "senalar",
+     "expr": "proud"
+    }
+   ],
+   "plano": "medio",
+   "corte": true
+  },
+  {
+   "texto": "Luckily for the thieves, the man hired to catch them is a scientist.",
+   "beat": "suerte",
+   "lugar": "castillo",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "newton",
+     "accion": "pensar",
+     "expr": "think"
+    }
+   ],
+   "plano": "medio",
+   "corte": true
+  },
+  {
+   "texto": "Unluckily… it's Isaac Newton. He goes undercover in London's taverns and gets twenty-eight counterfeiters convicted.",
+   "beat": "desgracia",
+   "lugar": "ceca",
+   "hora": "noche",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "newton_disfraz",
+     "accion": "senalar",
+     "expr": "determined"
+    },
+    {
+     "id": "limador",
+     "accion": "asustarse",
+     "expr": "scared",
+     "globo": "sudor"
+    }
+   ],
+   "plano": "medio",
+   "cifra": {
+    "texto": "28",
+    "palabra": "twenty-eight"
+   },
+   "golpe": "unluckily",
+   "corte": true,
+   "voz": "[dramatic] Unluckily… it's Isaac Newton. [excited] He goes undercover in London's taverns and gets twenty-eight counterfeiters convicted."
+  },
+  {
+   "texto": "Here's the thing: it's like the crust on a pizza. Take one bite, and everyone notices.",
+   "beat": "giro",
+   "lugar": "pizza",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "nino",
+     "accion": "senalar",
+     "expr": "angry",
+     "globo": "enfado"
+    },
+    {
+     "id": "perro",
+     "accion": "encogerse",
+     "expr": "nervous"
+    }
+   ],
+   "plano": "medio",
+   "corte": true,
+   "voz": "[curious] Here's the thing: it's like the crust on a pizza. Take one bite, and everyone notices."
+  },
+  {
+   "texto": "Today, coins aren't silver… but the ridges stayed. Now they help blind people tell coins apart.",
+   "beat": "remate",
+   "lugar": "hoy",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "ciego",
+     "accion": "senalar",
+     "expr": "smile"
+    }
+   ],
+   "plano": "medio",
+   "corte": true,
+   "voz": "[warmly] Today, coins aren't silver… but the ridges stayed. Now they help blind people tell coins apart."
+  }
+ ]
+}

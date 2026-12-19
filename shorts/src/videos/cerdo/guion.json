@@ -1,0 +1,566 @@
+{
+ "titulo": "The Pig War (1859)",
+ "fuentes": [
+  "National Park Service, San Juan Island NHP, 'The Pig War' (nps.gov/sajh/learn/historyculture/the-pig-war.htm): June 15, 1859, Lyman Cutlar shot a Hudson's Bay Company pig eating his potatoes; Griffin's $100 demand; Pickett landed July 1859; Admiral Baynes refused to 'involve two great nations in a war over a squabble about a pig'; the only casualty was the pig; joint occupation ended 1872.",
+  "HistoryLink.org essay 5037 (historylink.org/File/5037): Cutlar offered $10, Griffin demanded $100; British threatened to arrest Cutlar; by the end of August 1859, 461 Americans and 14 cannons faced five British warships with 2,140 men.",
+  "Wikipedia, 'Pig War (1859)': large black pig rooting in Cutlar's garden; by August 10, 461 Americans with 14 cannons vs five British warships carrying 2,140 men; joint military occupation for 12 years; Kaiser Wilhelm I arbitration, decided October 21, 1872 in favor of the United States.",
+  "The Canadian Encyclopedia, 'Pig War': both nations claimed the San Juan Islands under the vague 1846 Oregon Treaty; settlers of both sides on the island; Treaty of Washington (1871) sent the dispute to Kaiser Wilhelm I.",
+  "NPS: Royal Marines withdrew from English Camp on November 25, 1872."
+ ],
+ "personajes": [
+  {
+   "id": "cutlar",
+   "nombre": "Lyman Cutlar",
+   "papel": "hombre",
+   "rasgos": {
+    "sombrero": "vaquero",
+    "colorSombrero": "#9a7a46",
+    "chaqueta": "#a8483a",
+    "pantalon": "#4f4a5a",
+    "zapatos": "#4a3020",
+    "cara": "barba",
+    "colorPelo": "#6a4a2a",
+    "botones": "#e8dcc0"
+   }
+  },
+  {
+   "id": "cutlar_r",
+   "nombre": "Lyman Cutlar",
+   "papel": "hombre",
+   "rasgos": {
+    "sombrero": "vaquero",
+    "colorSombrero": "#9a7a46",
+    "chaqueta": "#a8483a",
+    "pantalon": "#4f4a5a",
+    "zapatos": "#4a3020",
+    "cara": "barba",
+    "colorPelo": "#6a4a2a",
+    "botones": "#e8dcc0",
+    "extra": "fusil"
+   }
+  },
+  {
+   "id": "griffin",
+   "nombre": "Charles Griffin",
+   "papel": "hombre",
+   "rasgos": {
+    "sombrero": "chistera",
+    "colorSombrero": "#2a2a30",
+    "chaqueta": "#2f5a3e",
+    "pantalon": "#3a3a40",
+    "cara": "bigote",
+    "colorPelo": "#8a5a3a",
+    "robusto": true,
+    "botones": "#e0b84a"
+   }
+  },
+  {
+   "id": "pickett",
+   "nombre": "Captain Pickett",
+   "papel": "hombre",
+   "rasgos": {
+    "sombrero": "militar",
+    "colorSombrero": "#2a3450",
+    "chaqueta": "#2a3a6a",
+    "pantalon": "#6a7a9a",
+    "botones": "#e8c45a",
+    "pelo": "largo",
+    "colorPelo": "#9a6a3a",
+    "cara": "bigote",
+    "extra": "espada"
+   }
+  },
+  {
+   "id": "soldado1",
+   "nombre": "US soldier",
+   "papel": "hombre",
+   "rasgos": {
+    "sombrero": "militar",
+    "colorSombrero": "#2a3450",
+    "chaqueta": "#2a3a6a",
+    "pantalon": "#6a7a9a",
+    "botones": "#e8c45a",
+    "cinturon": "#f1efe6",
+    "extra": "fusil"
+   }
+  },
+  {
+   "id": "soldado2",
+   "nombre": "US soldier",
+   "papel": "hombre",
+   "rasgos": {
+    "sombrero": "militar",
+    "colorSombrero": "#2a3450",
+    "chaqueta": "#2a3a6a",
+    "pantalon": "#6a7a9a",
+    "botones": "#e8c45a",
+    "cinturon": "#f1efe6",
+    "extra": "fusil",
+    "cara": "bigote",
+    "colorPelo": "#3a2a1f"
+   }
+  },
+  {
+   "id": "soldado3",
+   "nombre": "US soldier",
+   "papel": "hombre",
+   "rasgos": {
+    "sombrero": "militar",
+    "colorSombrero": "#2a3450",
+    "chaqueta": "#2a3a6a",
+    "pantalon": "#6a7a9a",
+    "botones": "#e8c45a",
+    "cinturon": "#f1efe6",
+    "extra": "fusil",
+    "colorPelo": "#b5442a"
+   }
+  },
+  {
+   "id": "marine1",
+   "nombre": "Royal Marine",
+   "papel": "hombre",
+   "rasgos": {
+    "sombrero": "militar",
+    "colorSombrero": "#1f1f28",
+    "chaqueta": "#b8282e",
+    "pantalon": "#2a2a34",
+    "botones": "#e8c45a",
+    "cinturon": "#f1efe6",
+    "extra": "fusil"
+   }
+  },
+  {
+   "id": "marine2",
+   "nombre": "Royal Marine",
+   "papel": "hombre",
+   "rasgos": {
+    "sombrero": "militar",
+    "colorSombrero": "#1f1f28",
+    "chaqueta": "#b8282e",
+    "pantalon": "#2a2a34",
+    "botones": "#e8c45a",
+    "cinturon": "#f1efe6",
+    "extra": "fusil",
+    "cara": "bigote",
+    "colorPelo": "#a8742e"
+   }
+  },
+  {
+   "id": "baynes",
+   "nombre": "Admiral Baynes",
+   "papel": "hombre",
+   "rasgos": {
+    "sombrero": "pirata",
+    "colorSombrero": "#1f1f28",
+    "chaqueta": "#1f2a48",
+    "pantalon": "#1f2a48",
+    "botones": "#e8c45a",
+    "cara": "barba",
+    "colorPelo": "#d9d6d2",
+    "edad": "mayor",
+    "robusto": true
+   }
+  },
+  {
+   "id": "kaiser",
+   "nombre": "Kaiser Wilhelm I",
+   "papel": "hombre",
+   "rasgos": {
+    "sombrero": "corona",
+    "colorSombrero": "#f2c94c",
+    "chaqueta": "#2a3a5a",
+    "pantalon": "#1f1f28",
+    "botones": "#f2c94c",
+    "cara": "barba",
+    "colorPelo": "#e8e4dc",
+    "edad": "mayor",
+    "robusto": true,
+    "extra": "capa",
+    "colorExtra": "#8a1f2a"
+   }
+  },
+  {
+   "id": "cerdo",
+   "nombre": "The pig",
+   "papel": "cochino",
+   "rasgos": {
+    "piel": "#3f3a46",
+    "colorPelo": "#f1ece4"
+   }
+  }
+ ],
+ "frases": [
+  {
+   "texto": "In 1859, America and Britain nearly went to war… over a pig.",
+   "beat": "gancho",
+   "lugar": "isla",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "soldado1",
+     "accion": "senalar",
+     "expr": "angry"
+    },
+    {
+     "id": "cerdo",
+     "accion": "quieto",
+     "expr": "grin"
+    },
+    {
+     "id": "marine1",
+     "accion": "senalar",
+     "expr": "furious"
+    }
+   ],
+   "plano": "general",
+   "cifra": {
+    "texto": "1859"
+   }
+  },
+  {
+   "texto": "San Juan Island. Both countries claim it, and both have settlers living side by side.",
+   "beat": "lugar",
+   "lugar": "isla",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "cutlar",
+     "accion": "saludar",
+     "expr": "smile"
+    },
+    {
+     "id": "griffin",
+     "accion": "saludar",
+     "expr": "stern"
+    }
+   ],
+   "plano": "general",
+   "corte": true
+  },
+  {
+   "texto": "One morning, farmer Lyman Cutlar finds a big black pig eating his potatoes.",
+   "beat": "escalada",
+   "lugar": "isla",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "cutlar",
+     "accion": "asustarse",
+     "expr": "shock",
+     "globo": "exclamacion"
+    },
+    {
+     "id": "cerdo",
+     "accion": "quieto",
+     "expr": "grin"
+    }
+   ],
+   "plano": "medio",
+   "corte": true
+  },
+  {
+   "texto": "So he shoots it.",
+   "beat": "escalada",
+   "lugar": "isla",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "cutlar_r",
+     "accion": "senalar",
+     "expr": "angry"
+    },
+    {
+     "id": "cerdo",
+     "accion": "caer",
+     "expr": "dazed"
+    }
+   ],
+   "plano": "medio",
+   "golpe": "shoots",
+   "corte": true
+  },
+  {
+   "texto": "The pig belongs to a British company. Cutlar offers ten dollars.",
+   "beat": "escalada",
+   "lugar": "isla",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "griffin",
+     "accion": "senalar",
+     "expr": "furious",
+     "globo": "enfado"
+    },
+    {
+     "id": "cutlar",
+     "accion": "hablar",
+     "expr": "nervous"
+    }
+   ],
+   "plano": "medio",
+   "cifra": {
+    "texto": "$10",
+    "palabra": "ten"
+   },
+   "corte": true
+  },
+  {
+   "texto": "The British want a hundred… and threaten to arrest him.",
+   "beat": "escalada",
+   "lugar": "isla",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "griffin",
+     "accion": "senalar",
+     "expr": "angry"
+    },
+    {
+     "id": "cutlar",
+     "accion": "asustarse",
+     "expr": "scared",
+     "globo": "sudor"
+    }
+   ],
+   "plano": "primer_plano",
+   "cifra": {
+    "texto": "$100",
+    "palabra": "hundred"
+   },
+   "corte": true
+  },
+  {
+   "texto": "So the Americans send in the army.",
+   "beat": "escalada",
+   "lugar": "bahia",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "pickett",
+     "accion": "caminar",
+     "expr": "determined"
+    },
+    {
+     "id": "soldado1",
+     "accion": "caminar",
+     "expr": "determined"
+    },
+    {
+     "id": "soldado2",
+     "accion": "caminar",
+     "expr": "determined"
+    },
+    {
+     "id": "soldado3",
+     "accion": "caminar",
+     "expr": "determined"
+    }
+   ],
+   "plano": "general",
+   "corte": true
+  },
+  {
+   "texto": "Britain answers with warships.",
+   "beat": "escalada",
+   "lugar": "bahia",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "marine1",
+     "accion": "senalar",
+     "expr": "proud"
+    },
+    {
+     "id": "marine2",
+     "accion": "quieto",
+     "expr": "proud"
+    }
+   ],
+   "plano": "general",
+   "corte": true
+  },
+  {
+   "texto": "By August, over four hundred Americans with fourteen cannons face five warships carrying over two thousand men.",
+   "beat": "escalada",
+   "lugar": "bahia",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "pickett",
+     "accion": "asustarse",
+     "expr": "nervous",
+     "globo": "sudor"
+    },
+    {
+     "id": "soldado1",
+     "accion": "quieto",
+     "expr": "scared"
+    }
+   ],
+   "plano": "general",
+   "cifra": {
+    "texto": "2,140",
+    "sub": "British men",
+    "palabra": "thousand"
+   },
+   "corte": true
+  },
+  {
+   "texto": "Luckily, the British admiral refuses to start a war over a pig.",
+   "beat": "suerte",
+   "lugar": "bahia",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "baynes",
+     "accion": "hablar",
+     "expr": "stern"
+    },
+    {
+     "id": "marine1",
+     "accion": "quieto",
+     "expr": "confused"
+    }
+   ],
+   "plano": "medio",
+   "corte": true
+  },
+  {
+   "texto": "Unluckily… nobody wants to leave first. So both armies just… stay. For twelve years.",
+   "beat": "desgracia",
+   "lugar": "bahia",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "soldado1",
+     "accion": "sentado",
+     "expr": "bored",
+     "globo": "zzz"
+    },
+    {
+     "id": "marine1",
+     "accion": "sentado",
+     "expr": "bored"
+    }
+   ],
+   "plano": "medio",
+   "cifra": {
+    "texto": "12",
+    "sub": "years",
+    "palabra": "twelve"
+   },
+   "corte": true
+  },
+  {
+   "texto": "Here's the thing: it was never about the pig. Two countries shared one island with no clear border.",
+   "beat": "giro",
+   "lugar": "isla",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "cutlar",
+     "accion": "quieto",
+     "expr": "angry"
+    },
+    {
+     "id": "griffin",
+     "accion": "quieto",
+     "expr": "stern"
+    }
+   ],
+   "plano": "medio",
+   "corte": true
+  },
+  {
+   "texto": "Like roommates with an unlabeled fridge… sooner or later, someone eats the wrong potatoes.",
+   "beat": "giro",
+   "lugar": "isla",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "cutlar",
+     "accion": "encogerse",
+     "expr": "confused"
+    }
+   ],
+   "plano": "primer_plano",
+   "corte": true
+  },
+  {
+   "texto": "Finally, they let the German Kaiser decide. In 1872, he gives the islands to America.",
+   "beat": "escalada",
+   "lugar": "salon",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "kaiser",
+     "accion": "senalar",
+     "expr": "proud",
+     "globo": "idea"
+    }
+   ],
+   "plano": "medio",
+   "cifra": {
+    "texto": "1872",
+    "palabra": "1872"
+   },
+   "corte": true
+  },
+  {
+   "texto": "The British pack up and leave.",
+   "beat": "remate",
+   "lugar": "bahia",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "marine1",
+     "accion": "caminar",
+     "expr": "sad"
+    },
+    {
+     "id": "marine2",
+     "accion": "caminar",
+     "expr": "sad"
+    }
+   ],
+   "plano": "general",
+   "corte": true
+  },
+  {
+   "texto": "And the only casualty of the entire war… was the pig.",
+   "beat": "remate",
+   "lugar": "isla",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "cerdo",
+     "accion": "celebrar",
+     "expr": "smile"
+    },
+    {
+     "id": "cutlar",
+     "accion": "quieto",
+     "expr": "shock"
+    }
+   ],
+   "plano": "medio",
+   "corte": true
+  }
+ ]
+}

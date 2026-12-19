@@ -1,0 +1,445 @@
+{
+ "titulo": "The Mechanical Turk (1770)",
+ "fuentes": [
+  "Wikipedia, 'Mechanical Turk': Wolfgang von Kempelen built the Turk to impress Empress Maria Theresa after seeing François Pelletier's illusions at Schönbrunn Palace in 1769, promising a creation that would surpass them; he presented it in 1770, about six months later. Before each game the cabinet doors were opened to show clockwork machinery. A hidden chess master operated it from a sliding seat and followed the game through magnets under the board. In 1809 at Schönbrunn, Napoleon played it; he tried illegal moves, the Turk returned the piece, and Napoleon lost. The Turk is said to have played Benjamin Franklin in Paris. It was destroyed by fire in Philadelphia on 5 July 1854. https://en.wikipedia.org/wiki/Mechanical_Turk",
+  "History.com, 'The Mechanical Turk': Kempelen's 1770 chess-playing automaton, the hidden operator and the 1809 game against Napoleon. https://www.history.com/articles/mechanical-turk-chess-automaton",
+  "chess.com, 'The Turk': games against Napoleon (1809, operated by Johann Allgaier) and Benjamin Franklin (Paris, 1783). https://www.chess.com/article/view/the-turk",
+  "Amazon Mechanical Turk (mturk.com) and Wikipedia 'Amazon Mechanical Turk': Amazon's crowdsourcing marketplace, named after the 18th-century chess automaton, where people do tasks that computers cannot do well ('artificial artificial intelligence'). https://en.wikipedia.org/wiki/Amazon_Mechanical_Turk"
+ ],
+ "personajes": [
+  {
+   "id": "turco",
+   "nombre": "The Turk",
+   "papel": "hombre",
+   "rasgos": {
+    "sombrero": "turbante",
+    "colorSombrero": "#f4efe4",
+    "chaqueta": "#a8322c",
+    "pantalon": "#3a5a8a",
+    "vestido": true,
+    "cara": "barba",
+    "colorPelo": "#1f1a17",
+    "extra": "capa",
+    "colorExtra": "#2f5a8a",
+    "botones": "#e8c45a",
+    "cinturon": "#e8c45a",
+    "robusto": true
+   }
+  },
+  {
+   "id": "kempelen",
+   "nombre": "Wolfgang von Kempelen",
+   "papel": "hombre",
+   "rasgos": {
+    "sombrero": "tricornio",
+    "colorSombrero": "#2a2530",
+    "chaqueta": "#6a3a6a",
+    "pantalon": "#e8e0cc",
+    "botones": "#e8c45a",
+    "colorPelo": "#e8e4dc",
+    "zapatos": "#1f1a17"
+   }
+  },
+  {
+   "id": "emperatriz",
+   "nombre": "Empress Maria Theresa",
+   "papel": "reina",
+   "rasgos": {
+    "chaqueta": "#3a3448",
+    "colorPelo": "#e8e4dc",
+    "pelo": "mono",
+    "extra": "capa",
+    "colorExtra": "#b0262c",
+    "robusto": true
+   }
+  },
+  {
+   "id": "franklin",
+   "nombre": "Benjamin Franklin",
+   "papel": "abuelo",
+   "rasgos": {
+    "pelo": "corto",
+    "colorPelo": "#d9d6d2",
+    "cara": "gafas",
+    "chaqueta": "#7a5a3a",
+    "pantalon": "#5a4632",
+    "robusto": true
+   }
+  },
+  {
+   "id": "napoleon",
+   "nombre": "Napoleon",
+   "papel": "hombre",
+   "rasgos": {
+    "sombrero": "bicornio",
+    "colorSombrero": "#1f1a17",
+    "chaqueta": "#24305a",
+    "pantalon": "#f4f1ea",
+    "botones": "#e8c45a",
+    "cinturon": "#f4f1ea",
+    "colorPelo": "#3a2a1f",
+    "zapatos": "#1f1a17"
+   }
+  },
+  {
+   "id": "maestro",
+   "nombre": "Hidden chess master",
+   "papel": "hombre",
+   "rasgos": {
+    "chaqueta": "#5a4a3a",
+    "pantalon": "#3a3440",
+    "cara": "gafas",
+    "colorPelo": "#1f1a17",
+    "pelo": "rizado"
+   }
+  },
+  {
+   "id": "cortesano",
+   "nombre": "Courtier",
+   "papel": "hombre",
+   "rasgos": {
+    "chaqueta": "#3f7a5a",
+    "pantalon": "#e8e0cc",
+    "colorPelo": "#e8e4dc",
+    "botones": "#e8c45a"
+   }
+  },
+  {
+   "id": "dama",
+   "nombre": "Lady of the court",
+   "papel": "mujer",
+   "rasgos": {
+    "chaqueta": "#d87aa0",
+    "colorPelo": "#e8e4dc",
+    "pelo": "mono",
+    "vestido": true
+   }
+  },
+  {
+   "id": "cortesano2",
+   "nombre": "Courtier",
+   "papel": "hombre",
+   "rasgos": {
+    "chaqueta": "#c98a2a",
+    "pantalon": "#3a3440",
+    "colorPelo": "#8a5a2b",
+    "cara": "bigote"
+   }
+  }
+ ],
+ "frases": [
+  {
+   "texto": "A chess robot beat Napoleon…",
+   "beat": "gancho",
+   "lugar": "turco",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "napoleon",
+     "accion": "asustarse",
+     "expr": "furious",
+     "globo": "enfado"
+    },
+    {
+     "id": "turco",
+     "accion": "sentado",
+     "expr": "grin"
+    }
+   ],
+   "plano": "medio",
+   "golpe": "beat",
+   "voz": "[excited] A chess robot beat Napoleon…"
+  },
+  {
+   "texto": "and the robot was a man hiding in a box.",
+   "beat": "gancho",
+   "lugar": "turco",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "maestro",
+     "accion": "sentado",
+     "expr": "grin"
+    },
+    {
+     "id": "turco",
+     "accion": "sentado",
+     "expr": "neutral"
+    }
+   ],
+   "plano": "medio",
+   "corte": true,
+   "voz": "[dramatic] and the robot was a man hiding in a box."
+  },
+  {
+   "texto": "Vienna, 1769. Wolfgang von Kempelen promises the Empress a trick better than any magician's.",
+   "beat": "lugar",
+   "lugar": "salon",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "kempelen",
+     "accion": "saludar",
+     "expr": "proud"
+    },
+    {
+     "id": "emperatriz",
+     "accion": "quieto",
+     "expr": "think",
+     "globo": "interrogacion"
+    }
+   ],
+   "plano": "medio",
+   "cifra": {
+    "texto": "1769",
+    "palabra": "1769"
+   },
+   "corte": true
+  },
+  {
+   "texto": "Six months later, he rolls out the Turk: a machine that plays chess… and wins.",
+   "beat": "escalada",
+   "lugar": "turco",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "kempelen",
+     "accion": "senalar",
+     "expr": "proud"
+    },
+    {
+     "id": "turco",
+     "accion": "sentado",
+     "expr": "grin"
+    },
+    {
+     "id": "dama",
+     "accion": "asustarse",
+     "expr": "shock",
+     "globo": "exclamacion"
+    },
+    {
+     "id": "cortesano",
+     "accion": "quieto",
+     "expr": "confused"
+    }
+   ],
+   "plano": "general",
+   "corte": true,
+   "voz": "[excited] Six months later, he rolls out the Turk: a machine that plays chess… and wins."
+  },
+  {
+   "texto": "Before every game, he opens the doors. Nothing inside but gears.",
+   "beat": "escalada",
+   "lugar": "turco",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "kempelen",
+     "accion": "senalar",
+     "expr": "smile"
+    },
+    {
+     "id": "turco",
+     "accion": "sentado",
+     "expr": "neutral"
+    },
+    {
+     "id": "cortesano",
+     "accion": "pensar",
+     "expr": "think"
+    }
+   ],
+   "plano": "medio",
+   "corte": true
+  },
+  {
+   "texto": "It tours Europe and even beats Benjamin Franklin.",
+   "beat": "escalada",
+   "lugar": "turco",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "franklin",
+     "accion": "encogerse",
+     "expr": "confused",
+     "globo": "interrogacion"
+    },
+    {
+     "id": "turco",
+     "accion": "sentado",
+     "expr": "grin"
+    }
+   ],
+   "plano": "medio",
+   "corte": true
+  },
+  {
+   "texto": "Then it plays Napoleon. Napoleon cheats.",
+   "beat": "escalada",
+   "lugar": "turco",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "napoleon",
+     "accion": "hablar",
+     "expr": "evil"
+    },
+    {
+     "id": "turco",
+     "accion": "sentado",
+     "expr": "neutral"
+    }
+   ],
+   "plano": "medio",
+   "corte": true,
+   "voz": "Then it plays Napoleon. [sarcastic] Napoleon cheats."
+  },
+  {
+   "texto": "The Turk shakes its head… and puts the piece back.",
+   "beat": "escalada",
+   "lugar": "turco",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "turco",
+     "accion": "sentado",
+     "expr": "stern"
+    },
+    {
+     "id": "napoleon",
+     "accion": "asustarse",
+     "expr": "shock",
+     "globo": "exclamacion"
+    }
+   ],
+   "plano": "medio",
+   "corte": true
+  },
+  {
+   "texto": "Napoleon loses anyway.",
+   "beat": "escalada",
+   "lugar": "turco",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "napoleon",
+     "accion": "llorar",
+     "expr": "furious",
+     "globo": "enfado"
+    }
+   ],
+   "plano": "primer_plano",
+   "golpe": "loses",
+   "corte": true,
+   "voz": "[laughs] Napoleon loses anyway."
+  },
+  {
+   "texto": "Luckily, it's just a machine.",
+   "beat": "suerte",
+   "lugar": "turco",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "turco",
+     "accion": "sentado",
+     "expr": "smile_closed"
+    },
+    {
+     "id": "kempelen",
+     "accion": "quieto",
+     "expr": "smile"
+    }
+   ],
+   "plano": "medio",
+   "corte": true
+  },
+  {
+   "texto": "Unluckily… it isn't. A chess master hides inside, sliding his seat whenever the doors open.",
+   "beat": "desgracia",
+   "lugar": "turco",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "maestro",
+     "accion": "sentado",
+     "expr": "nervous"
+    },
+    {
+     "id": "turco",
+     "accion": "sentado",
+     "expr": "neutral"
+    }
+   ],
+   "plano": "medio",
+   "corte": true,
+   "golpe": "isn't",
+   "voz": "[dramatic] Unluckily… it isn't. A chess master hides inside, sliding his seat whenever the doors open."
+  },
+  {
+   "texto": "Here's the thing: it's like a puppet show. Everyone watches the puppet… nobody looks for the hand.",
+   "beat": "giro",
+   "lugar": "turco",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "dama",
+     "accion": "celebrar",
+     "expr": "laugh"
+    },
+    {
+     "id": "cortesano2",
+     "accion": "saludar",
+     "expr": "laugh"
+    },
+    {
+     "id": "turco",
+     "accion": "sentado",
+     "expr": "grin"
+    },
+    {
+     "id": "maestro",
+     "accion": "sentado",
+     "expr": "think"
+    }
+   ],
+   "plano": "general",
+   "corte": true,
+   "voz": "[curious] Here's the thing: it's like a puppet show. Everyone watches the puppet… nobody looks for the hand."
+  },
+  {
+   "texto": "And today, Amazon runs a website where hidden humans do the work computers can't. It's called… Mechanical Turk.",
+   "beat": "remate",
+   "lugar": "turco",
+   "hora": "dia",
+   "clima": "despejado",
+   "actuan": [
+    {
+     "id": "maestro",
+     "accion": "sentado",
+     "expr": "grin"
+    },
+    {
+     "id": "turco",
+     "accion": "sentado",
+     "expr": "smile_closed"
+    }
+   ],
+   "plano": "medio",
+   "corte": true,
+   "voz": "And today, Amazon runs a website where hidden humans do the work computers can't. It's called… [excited] Mechanical Turk."
+  }
+ ]
+}
